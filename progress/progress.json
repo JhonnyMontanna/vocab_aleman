@@ -1,0 +1,52 @@
+{
+  "palabras": {
+    "tür|puerta": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T20:09:17.572364",
+      "proximo_repaso": "2026-08-26T20:09:17.572364"
+    },
+    "tür|puerta|articulo": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T20:09:17.572387",
+      "proximo_repaso": "2026-08-26T20:09:17.572387"
+    },
+    "gehen|ir": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T20:09:17.572493",
+      "proximo_repaso": "2026-08-26T20:09:17.572493"
+    },
+    "schnell|rápido": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T20:09:17.572529",
+      "proximo_repaso": "2026-08-26T20:09:17.572529"
+    },
+    "tisch|mesa": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T20:09:17.572569",
+      "proximo_repaso": "2026-08-26T20:09:17.572569"
+    },
+    "tisch|mesa|articulo": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-25T20:09:17.572584",
+      "proximo_repaso": "2026-08-27T20:09:17.572584"
+    },
+    "haus|casa": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T20:09:17.572612",
+      "proximo_repaso": "2026-08-26T20:09:17.572612"
+    },
+    "haus|casa|articulo": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T20:09:17.572622",
+      "proximo_repaso": "2026-08-26T20:09:17.572622"
+    }
+  }
+}
