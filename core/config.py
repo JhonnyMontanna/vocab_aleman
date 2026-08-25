@@ -6,6 +6,7 @@ VALIDACION_ESTRICTA = False
 
 # Rutas
 RUTA_CSV = "data/vocabulario.csv"
+RUTA_CSV_VERBOS = "data/verbos.csv"
 RUTA_PROGRESO = "progress/progress.json"
 
 # Cuántas palabras se preguntan por sesión (None = todas)

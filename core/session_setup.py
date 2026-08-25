@@ -45,3 +45,24 @@ def filtrar_por_tipo(vocabulario, tipos):
         print("Ningún tipo seleccionado tiene palabras, se usa todo el vocabulario.\n")
         return vocabulario
     return filtrado
+
+
+def elegir_tiempos():
+    from quiz_modes.conjugation import TIEMPOS, TIEMPO_LABEL
+
+    print("Tiempos verbales a incluir:")
+    for i, tiempo in enumerate(TIEMPOS, start=1):
+        print(f"  {i}. {TIEMPO_LABEL[tiempo]}")
+    print(f"  {len(TIEMPOS) + 1}. Todos")
+    print("Elige uno o varios separados por coma, o 'todos':")
+    entrada = input("> ").strip().lower()
+
+    if entrada in ("todos", str(len(TIEMPOS) + 1), ""):
+        return list(TIEMPOS)
+
+    seleccion = []
+    for parte in entrada.split(","):
+        parte = parte.strip()
+        if parte.isdigit() and 1 <= int(parte) <= len(TIEMPOS):
+            seleccion.append(TIEMPOS[int(parte) - 1])
+    return seleccion or list(TIEMPOS)
