@@ -66,3 +66,24 @@ def elegir_tiempos():
         if parte.isdigit() and 1 <= int(parte) <= len(TIEMPOS):
             seleccion.append(TIEMPOS[int(parte) - 1])
     return seleccion or list(TIEMPOS)
+
+
+def elegir_casos():
+    from core.case_data import CASOS, CASO_LABEL
+
+    print("Casos a incluir:")
+    for i, caso in enumerate(CASOS, start=1):
+        print(f"  {i}. {CASO_LABEL[caso]}")
+    print(f"  {len(CASOS) + 1}. Todos")
+    print("Elige uno o varios separados por coma, o 'todos':")
+    entrada = input("> ").strip().lower()
+
+    if entrada in ("todos", str(len(CASOS) + 1), ""):
+        return list(CASOS)
+
+    seleccion = []
+    for parte in entrada.split(","):
+        parte = parte.strip()
+        if parte.isdigit() and 1 <= int(parte) <= len(CASOS):
+            seleccion.append(CASOS[int(parte) - 1])
+    return seleccion or list(CASOS)

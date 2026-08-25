@@ -97,22 +97,76 @@
       "proximo_repaso": "2026-08-27T21:00:36.889882"
     },
     "tür|puerta|plural": {
-      "aciertos": 1,
+      "aciertos": 0,
       "fallos": 2,
-      "ultimo_repaso": "2026-08-25T15:15:46.154177",
-      "proximo_repaso": "2026-08-26T15:15:46.154177"
+      "ultimo_repaso": "2026-08-25T21:14:36.788183",
+      "proximo_repaso": "2026-08-26T21:14:36.788183"
     },
     "tisch|mesa|plural": {
-      "aciertos": 1,
+      "aciertos": 0,
       "fallos": 2,
-      "ultimo_repaso": "2026-08-25T15:15:43.129288",
-      "proximo_repaso": "2026-08-26T15:15:43.129288"
+      "ultimo_repaso": "2026-08-25T21:14:36.788102",
+      "proximo_repaso": "2026-08-26T21:14:36.788102"
     },
     "haus|casa|plural": {
-      "aciertos": 3,
+      "aciertos": 2,
       "fallos": 0,
-      "ultimo_repaso": "2026-08-25T15:15:39.964763",
-      "proximo_repaso": "2026-09-02T15:15:39.964763"
+      "ultimo_repaso": "2026-08-25T21:14:36.788161",
+      "proximo_repaso": "2026-08-29T21:14:36.788161"
+    },
+    "tisch|mesa|declinacion|akkusativ": {
+      "aciertos": 1,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T15:22:36.291012",
+      "proximo_repaso": "2026-08-26T15:22:36.291012"
+    },
+    "haus|casa|declinacion|dativ": {
+      "aciertos": 1,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T21:18:49.632513",
+      "proximo_repaso": "2026-08-26T21:18:49.632513"
+    },
+    "tür|puerta|declinacion|akkusativ": {
+      "aciertos": 1,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T15:22:40.975411",
+      "proximo_repaso": "2026-08-26T15:22:40.975411"
+    },
+    "tür|puerta|declinacion|dativ": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T21:18:49.632456",
+      "proximo_repaso": "2026-08-26T21:18:49.632456"
+    },
+    "tisch|mesa|declinacion|dativ": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T21:18:49.632490",
+      "proximo_repaso": "2026-08-26T21:18:49.632490"
+    },
+    "haus|casa|declinacion|nominativ": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-25T15:21:54.803602",
+      "proximo_repaso": "2026-08-27T15:21:54.803602"
+    },
+    "tür|puerta|declinacion|nominativ": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-25T15:22:08.286427",
+      "proximo_repaso": "2026-08-27T15:22:08.286427"
+    },
+    "tisch|mesa|declinacion|nominativ": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-25T15:22:12.003571",
+      "proximo_repaso": "2026-08-27T15:22:12.003571"
+    },
+    "haus|casa|declinacion|akkusativ": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-25T15:22:27.872129",
+      "proximo_repaso": "2026-08-27T15:22:27.872129"
     }
   }
 }

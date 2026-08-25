@@ -5,9 +5,11 @@ import random
 from core import config
 from core.loader import cargar_vocabulario
 from core.verb_loader import cargar_verbos, PRONOMBRES
-from core.session_setup import elegir_direccion, elegir_formato, elegir_tipos, elegir_tiempos, filtrar_por_tipo
+from core.session_setup import (
+    elegir_direccion, elegir_formato, elegir_tipos, elegir_tiempos, elegir_casos, filtrar_por_tipo,
+)
 from progress.tracker import cargar_progreso, guardar_progreso, registrar_resultado, peso_prioridad
-from quiz_modes import free_text, multiple_choice, article_quiz, conjugation, plural
+from quiz_modes import free_text, multiple_choice, article_quiz, conjugation, plural, declension
 import stats
 
 
@@ -112,14 +114,41 @@ def sesion_plurales(vocabulario, progreso):
     print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
 
 
+def sesion_declinacion(vocabulario, progreso):
+    sustantivos = [p for p in vocabulario if p["tipo"] == "sustantivo"]
+    if not sustantivos:
+        print("No hay sustantivos en el vocabulario.\n")
+        return
+
+    casos = elegir_casos()
+    formato_sesion = elegir_formato()
+    palabras = elegir_palabras(sustantivos, progreso, config.PALABRAS_POR_SESION)
+    correctas = 0
+
+    for palabra in palabras:
+        caso = random.choice(casos)
+        formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
+
+        if formato == "libre":
+            acerto = declension.preguntar_libre(palabra, caso)
+        else:
+            acerto = declension.preguntar_multiple(palabra, caso)
+
+        registrar_resultado(progreso, f"{palabra['id']}|declinacion|{caso}", acerto)
+        correctas += acerto
+
+    print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
+
+
 def menu():
     print("=== Repaso de vocabulario en alemán ===")
     print("1. Sesión de vocabulario")
     print("2. Sesión de artículos (der/die/das)")
     print("3. Sesión de conjugación de verbos")
     print("4. Sesión de plurales")
-    print("5. Ver estadísticas")
-    print("6. Salir")
+    print("5. Sesión de declinación (Nom/Akk/Dat/Gen)")
+    print("6. Ver estadísticas")
+    print("7. Salir")
     return input("> ").strip()
 
 
@@ -144,8 +173,11 @@ def main():
             sesion_plurales(vocabulario, progreso)
             guardar_progreso(config.RUTA_PROGRESO, progreso)
         elif opcion == "5":
-            stats.mostrar_estadisticas(vocabulario)
+            sesion_declinacion(vocabulario, progreso)
+            guardar_progreso(config.RUTA_PROGRESO, progreso)
         elif opcion == "6":
+            stats.mostrar_estadisticas(vocabulario)
+        elif opcion == "7":
             print("¡Bis bald!")
             break
         else:
