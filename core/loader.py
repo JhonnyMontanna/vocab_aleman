@@ -10,6 +10,7 @@ COLUMNAS_REQUERIDAS = [
     "tipo",
     "categoria",
     "ejemplo_aleman",
+    "plural",
 ]
 
 
@@ -49,9 +50,14 @@ def _normalizar_fila(fila, num_linea):
 
     tipo = fila["tipo"].strip().lower()
     articulo = fila["articulo"].strip().lower()
+    plural = fila["plural"].strip()
     if tipo == "sustantivo" and articulo not in ("der", "die", "das"):
         raise PalabraInvalidaError(
             f"Línea {num_linea}: sustantivo '{palabra}' sin articulo der/die/das válido."
+        )
+    if tipo == "sustantivo" and not plural:
+        raise PalabraInvalidaError(
+            f"Línea {num_linea}: sustantivo '{palabra}' sin plural."
         )
 
     return {
@@ -61,6 +67,7 @@ def _normalizar_fila(fila, num_linea):
         "tipo": tipo,
         "categoria": fila["categoria"].strip(),
         "ejemplo_aleman": fila["ejemplo_aleman"].strip(),
+        "plural": plural,
         # id estable para llevar el progreso aunque cambie el orden del CSV
         "id": f"{palabra.lower()}|{traduccion.lower()}",
     }

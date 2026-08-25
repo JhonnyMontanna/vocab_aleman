@@ -1,6 +1,6 @@
-palabra_alemana,articulo,traduccion_es,tipo,categoria,ejemplo_aleman
-Haus,das,casa,sustantivo,hogar,Das Haus ist groß.
-Tisch,der,mesa,sustantivo,hogar,Der Tisch ist neu.
-Tür,die,puerta,sustantivo,hogar,Die Tür ist offen.
-gehen,,ir,verbo,verbos,Ich gehe nach Hause.
-schnell,,rápido,adjetivo,adjetivos,Er läuft schnell.
+palabra_alemana,articulo,traduccion_es,tipo,categoria,ejemplo_aleman,plural
+Haus,das,casa,sustantivo,hogar,Das Haus ist groß.,Häuser
+Tisch,der,mesa,sustantivo,hogar,Der Tisch ist neu.,Tische
+Tür,die,puerta,sustantivo,hogar,Die Tür ist offen.,Türen
+gehen,,ir,verbo,verbos,Ich gehe nach Hause.,
+schnell,,rápido,adjetivo,adjetivos,Er läuft schnell.,
