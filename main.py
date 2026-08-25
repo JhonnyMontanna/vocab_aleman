@@ -4,46 +4,67 @@ import random
 
 from core import config
 from core.loader import cargar_vocabulario
+from core.session_setup import elegir_direccion, elegir_formato, elegir_tipos, filtrar_por_tipo
 from progress.tracker import cargar_progreso, guardar_progreso, registrar_resultado, peso_prioridad
 from quiz_modes import free_text, multiple_choice, article_quiz
 import stats
 
 
-def elegir_palabras(vocabulario, progreso, cantidad):
-    pesos = [peso_prioridad(progreso, p["id"], config.FACTOR_PRIORIDAD_FALLOS) for p in vocabulario]
-    cantidad = cantidad or len(vocabulario)
-    cantidad = min(cantidad, len(vocabulario))
-    return random.choices(vocabulario, weights=pesos, k=cantidad) if cantidad < len(vocabulario) \
-        else random.sample(vocabulario, k=len(vocabulario))
+def elegir_palabras(pool, progreso, cantidad):
+    pesos = [peso_prioridad(progreso, p["id"], config.FACTOR_PRIORIDAD_FALLOS) for p in pool]
+    cantidad = min(cantidad or len(pool), len(pool))
+    if cantidad < len(pool):
+        return random.choices(pool, weights=pesos, k=cantidad)
+    return random.sample(pool, k=len(pool))
 
 
-def sesion_mixta(vocabulario, progreso):
-    palabras = elegir_palabras(vocabulario, progreso, config.PALABRAS_POR_SESION)
+def sesion_vocabulario(vocabulario, progreso):
+    tipos = elegir_tipos(vocabulario)
+    pool = filtrar_por_tipo(vocabulario, tipos)
+    direccion_sesion = elegir_direccion()
+    formato_sesion = elegir_formato()
+
+    palabras = elegir_palabras(pool, progreso, config.PALABRAS_POR_SESION)
     correctas = 0
 
     for palabra in palabras:
-        modo = random.choice(["libre", "multiple"])
-        if modo == "libre":
-            acerto = free_text.preguntar(palabra, config.VALIDACION_ESTRICTA)
+        direccion = random.choice(["es_de", "de_es"]) if direccion_sesion == "mixto" else direccion_sesion
+        formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
+
+        if formato == "libre":
+            acerto = free_text.preguntar(palabra, config.VALIDACION_ESTRICTA, direccion)
         else:
-            acerto = multiple_choice.preguntar(palabra, vocabulario)
+            acerto = multiple_choice.preguntar(palabra, pool, direccion)
 
         registrar_resultado(progreso, palabra["id"], acerto)
         correctas += acerto
 
-        if palabra["tipo"] == "sustantivo":
-            acerto_articulo = article_quiz.preguntar(palabra)
-            if acerto_articulo is not None:
-                registrar_resultado(progreso, palabra["id"] + "|articulo", acerto_articulo)
+    print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
+
+
+def sesion_articulos(vocabulario, progreso):
+    sustantivos = [p for p in vocabulario if p["tipo"] == "sustantivo"]
+    if not sustantivos:
+        print("No hay sustantivos en el vocabulario.\n")
+        return
+
+    palabras = elegir_palabras(sustantivos, progreso, config.PALABRAS_POR_SESION)
+    correctas = 0
+
+    for palabra in palabras:
+        acerto = article_quiz.preguntar(palabra)
+        registrar_resultado(progreso, palabra["id"] + "|articulo", acerto)
+        correctas += acerto
 
     print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
 
 
 def menu():
     print("=== Repaso de vocabulario en alemán ===")
-    print("1. Sesión de repaso (modo mixto)")
-    print("2. Ver estadísticas")
-    print("3. Salir")
+    print("1. Sesión de vocabulario")
+    print("2. Sesión de artículos (der/die/das)")
+    print("3. Ver estadísticas")
+    print("4. Salir")
     return input("> ").strip()
 
 
@@ -55,11 +76,14 @@ def main():
         opcion = menu()
 
         if opcion == "1":
-            sesion_mixta(vocabulario, progreso)
+            sesion_vocabulario(vocabulario, progreso)
             guardar_progreso(config.RUTA_PROGRESO, progreso)
         elif opcion == "2":
-            stats.mostrar_estadisticas(vocabulario)
+            sesion_articulos(vocabulario, progreso)
+            guardar_progreso(config.RUTA_PROGRESO, progreso)
         elif opcion == "3":
+            stats.mostrar_estadisticas(vocabulario)
+        elif opcion == "4":
             print("¡Bis bald!")
             break
         else:

@@ -1,16 +1,16 @@
-"""Modo opción múltiple: ES->DE o DE->ES, distractores del resto del vocabulario."""
+"""Modo opción múltiple: dirección la decide quien llama (es_de / de_es)."""
 
 import random
 
 
-def preguntar(palabra, todas_las_palabras):
-    direccion_es_a_de = random.choice([True, False])
-    campo_pregunta = "traduccion_es" if direccion_es_a_de else "palabra_alemana"
-    campo_respuesta = "palabra_alemana" if direccion_es_a_de else "traduccion_es"
-    idioma_respuesta = "alemán" if direccion_es_a_de else "español"
+def preguntar(palabra, pool, direccion):
+    if direccion == "es_de":
+        campo_pregunta, campo_respuesta, idioma_respuesta = "traduccion_es", "palabra_alemana", "alemán"
+    else:
+        campo_pregunta, campo_respuesta, idioma_respuesta = "palabra_alemana", "traduccion_es", "español"
 
     correcta = palabra[campo_respuesta]
-    distractores_pool = [p[campo_respuesta] for p in todas_las_palabras if p["id"] != palabra["id"]]
+    distractores_pool = [p[campo_respuesta] for p in pool if p["id"] != palabra["id"]]
     distractores = random.sample(distractores_pool, k=min(3, len(distractores_pool)))
 
     opciones = distractores + [correcta]

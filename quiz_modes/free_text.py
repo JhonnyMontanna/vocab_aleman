@@ -1,20 +1,13 @@
-"""Modo escritura libre: ES->DE o DE->ES."""
+"""Modo escritura libre: dirección la decide quien llama (es_de / de_es)."""
 
-import random
 from core.validator import es_correcta
 
 
-def preguntar(palabra, validacion_estricta):
-    direccion_es_a_de = random.choice([True, False])
-
-    if direccion_es_a_de:
-        pregunta = palabra["traduccion_es"]
-        esperado = palabra["palabra_alemana"]
-        idioma_respuesta = "alemán"
+def preguntar(palabra, validacion_estricta, direccion):
+    if direccion == "es_de":
+        pregunta, esperado, idioma_respuesta = palabra["traduccion_es"], palabra["palabra_alemana"], "alemán"
     else:
-        pregunta = palabra["palabra_alemana"]
-        esperado = palabra["traduccion_es"]
-        idioma_respuesta = "español"
+        pregunta, esperado, idioma_respuesta = palabra["palabra_alemana"], palabra["traduccion_es"], "español"
 
     respuesta = input(f"Traduce a {idioma_respuesta}: {pregunta}\n> ")
     acerto = es_correcta(respuesta, esperado, validacion_estricta)

@@ -1,52 +1,52 @@
 {
   "palabras": {
     "tür|puerta": {
-      "aciertos": 0,
-      "fallos": 1,
-      "ultimo_repaso": "2026-08-25T20:09:17.572364",
-      "proximo_repaso": "2026-08-26T20:09:17.572364"
+      "aciertos": 1,
+      "fallos": 2,
+      "ultimo_repaso": "2026-08-25T14:30:26.619239",
+      "proximo_repaso": "2026-08-26T14:30:26.619239"
     },
     "tür|puerta|articulo": {
-      "aciertos": 0,
-      "fallos": 1,
-      "ultimo_repaso": "2026-08-25T20:09:17.572387",
-      "proximo_repaso": "2026-08-26T20:09:17.572387"
+      "aciertos": 1,
+      "fallos": 2,
+      "ultimo_repaso": "2026-08-25T14:33:38.717599",
+      "proximo_repaso": "2026-08-26T14:33:38.717599"
     },
     "gehen|ir": {
-      "aciertos": 0,
-      "fallos": 1,
-      "ultimo_repaso": "2026-08-25T20:09:17.572493",
-      "proximo_repaso": "2026-08-26T20:09:17.572493"
+      "aciertos": 1,
+      "fallos": 2,
+      "ultimo_repaso": "2026-08-25T14:30:24.052259",
+      "proximo_repaso": "2026-08-26T14:30:24.052259"
     },
     "schnell|rápido": {
-      "aciertos": 0,
-      "fallos": 1,
-      "ultimo_repaso": "2026-08-25T20:09:17.572529",
-      "proximo_repaso": "2026-08-26T20:09:17.572529"
+      "aciertos": 1,
+      "fallos": 2,
+      "ultimo_repaso": "2026-08-25T14:30:16.834564",
+      "proximo_repaso": "2026-08-26T14:30:16.834564"
     },
     "tisch|mesa": {
-      "aciertos": 0,
-      "fallos": 1,
-      "ultimo_repaso": "2026-08-25T20:09:17.572569",
-      "proximo_repaso": "2026-08-26T20:09:17.572569"
+      "aciertos": 1,
+      "fallos": 2,
+      "ultimo_repaso": "2026-08-25T14:30:19.062016",
+      "proximo_repaso": "2026-08-26T14:30:19.062016"
     },
     "tisch|mesa|articulo": {
-      "aciertos": 1,
+      "aciertos": 3,
       "fallos": 0,
-      "ultimo_repaso": "2026-08-25T20:09:17.572584",
-      "proximo_repaso": "2026-08-27T20:09:17.572584"
+      "ultimo_repaso": "2026-08-25T14:33:40.815298",
+      "proximo_repaso": "2026-09-02T14:33:40.815298"
     },
     "haus|casa": {
-      "aciertos": 0,
-      "fallos": 1,
-      "ultimo_repaso": "2026-08-25T20:09:17.572612",
-      "proximo_repaso": "2026-08-26T20:09:17.572612"
+      "aciertos": 1,
+      "fallos": 2,
+      "ultimo_repaso": "2026-08-25T14:30:22.396035",
+      "proximo_repaso": "2026-08-26T14:30:22.396035"
     },
     "haus|casa|articulo": {
-      "aciertos": 0,
-      "fallos": 1,
-      "ultimo_repaso": "2026-08-25T20:09:17.572622",
-      "proximo_repaso": "2026-08-26T20:09:17.572622"
+      "aciertos": 1,
+      "fallos": 2,
+      "ultimo_repaso": "2026-08-25T14:33:33.529717",
+      "proximo_repaso": "2026-08-26T14:33:33.529717"
     }
   }
 }
