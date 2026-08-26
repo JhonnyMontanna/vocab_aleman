@@ -4,3 +4,123 @@ Tisch,der,mesa,sustantivo,hogar,Der Tisch ist neu.,Tische
 Tür,die,puerta,sustantivo,hogar,Die Tür ist offen.,Türen
 gehen,,ir,verbo,verbos,Ich gehe nach Hause.,
 schnell,,rápido,adjetivo,adjetivos,Er läuft schnell.,
+Brot,das,pan,sustantivo,comida,Das Brot ist frisch.,Brote
+Käse,der,queso,sustantivo,comida,Der Käse ist lecker.,Käse
+Apfel,der,manzana,sustantivo,comida,Der Apfel ist rot.,Äpfel
+Banane,die,plátano,sustantivo,comida,Die Banane ist gelb.,Bananen
+Ei,das,huevo,sustantivo,comida,Das Ei ist frisch.,Eier
+Fleisch,das,carne,sustantivo,comida,Das Fleisch ist teuer.,Fleische
+Fisch,der,pescado,sustantivo,comida,Der Fisch schmeckt gut.,Fische
+Gemüse,das,verdura,sustantivo,comida,Das Gemüse ist gesund.,Gemüse
+Suppe,die,sopa,sustantivo,comida,Die Suppe ist heiß.,Suppen
+Kartoffel,die,papa,sustantivo,comida,Die Kartoffel ist billig.,Kartoffeln
+Zwiebel,die,cebolla,sustantivo,comida,Die Zwiebel riecht stark.,Zwiebeln
+Tomate,die,tomate,sustantivo,comida,Die Tomate ist reif.,Tomaten
+Reis,der,arroz,sustantivo,comida,Der Reis ist weich.,Reis
+Nudel,die,fideo,sustantivo,comida,Die Nudel ist lang.,Nudeln
+Zucker,der,azúcar,sustantivo,comida,Der Zucker ist süß.,Zucker
+Salz,das,sal,sustantivo,comida,Das Salz ist wichtig.,Salze
+Pfeffer,der,pimienta,sustantivo,comida,Der Pfeffer ist scharf.,Pfeffer
+Butter,die,mantequilla,sustantivo,comida,Die Butter ist weich.,Butter
+Milch,die,leche,sustantivo,comida,Die Milch ist kalt.,Milche
+Kaffee,der,café,sustantivo,comida,Der Kaffee ist stark.,Kaffees
+Tee,der,té,sustantivo,comida,Der Tee ist warm.,Tees
+Wasser,das,agua,sustantivo,comida,Das Wasser ist klar.,Wässer
+Kuchen,der,pastel,sustantivo,comida,Der Kuchen ist süß.,Kuchen
+Torte,die,tarta,sustantivo,comida,Die Torte ist lecker.,Torten
+Schokolade,die,chocolate,sustantivo,comida,Die Schokolade ist dunkel.,Schokoladen
+Zitrone,die,limón,sustantivo,comida,Die Zitrone ist sauer.,Zitronen
+Orange,die,naranja,sustantivo,comida,Die Orange ist saftig.,Orangen
+Traube,die,uva,sustantivo,comida,Die Traube ist süß.,Trauben
+Karotte,die,zanahoria,sustantivo,comida,Die Karotte ist orange.,Karotten
+Pilz,der,hongo,sustantivo,comida,Der Pilz wächst im Wald.,Pilze
+Stuhl,der,silla,sustantivo,hogar,Der Stuhl ist bequem.,Stühle
+Bett,das,cama,sustantivo,hogar,Das Bett ist groß.,Betten
+Fenster,das,ventana,sustantivo,hogar,Das Fenster ist offen.,Fenster
+Wand,die,pared,sustantivo,hogar,Die Wand ist weiß.,Wände
+Boden,der,piso,sustantivo,hogar,Der Boden ist sauber.,Böden
+Decke,die,techo,sustantivo,hogar,Die Decke ist hoch.,Decken
+Küche,die,cocina,sustantivo,hogar,Die Küche ist klein.,Küchen
+Bad,das,baño,sustantivo,hogar,Das Bad ist modern.,Bäder
+Schrank,der,armario,sustantivo,hogar,Der Schrank ist voll.,Schränke
+Lampe,die,lámpara,sustantivo,hogar,Die Lampe ist hell.,Lampen
+Spiegel,der,espejo,sustantivo,hogar,Der Spiegel ist groß.,Spiegel
+Sofa,das,sofá,sustantivo,hogar,Das Sofa ist bequem.,Sofas
+Regal,das,estante,sustantivo,hogar,Das Regal ist voll.,Regale
+Teppich,der,alfombra,sustantivo,hogar,Der Teppich ist weich.,Teppiche
+Garten,der,jardín,sustantivo,hogar,Der Garten ist grün.,Gärten
+Balkon,der,balcón,sustantivo,hogar,Der Balkon ist klein.,Balkone
+Keller,der,sótano,sustantivo,hogar,Der Keller ist dunkel.,Keller
+Dach,das,tejado,sustantivo,hogar,Das Dach ist rot.,Dächer
+Treppe,die,escalera,sustantivo,hogar,Die Treppe ist steil.,Treppen
+Schlüssel,der,llave,sustantivo,hogar,Der Schlüssel ist verloren.,Schlüssel
+Herd,der,estufa,sustantivo,hogar,Der Herd ist heiß.,Herde
+Kühlschrank,der,refrigerador,sustantivo,hogar,Der Kühlschrank ist leer.,Kühlschränke
+Waschmaschine,die,lavadora,sustantivo,hogar,Die Waschmaschine ist laut.,Waschmaschinen
+Dusche,die,ducha,sustantivo,hogar,Die Dusche ist kalt.,Duschen
+Toilette,die,inodoro,sustantivo,hogar,Die Toilette ist sauber.,Toiletten
+Wohnzimmer,das,sala,sustantivo,hogar,Das Wohnzimmer ist gemütlich.,Wohnzimmer
+Schlafzimmer,das,dormitorio,sustantivo,hogar,Das Schlafzimmer ist ruhig.,Schlafzimmer
+Esszimmer,das,comedor,sustantivo,hogar,Das Esszimmer ist hell.,Esszimmer
+Vorhang,der,cortina,sustantivo,hogar,Der Vorhang ist blau.,Vorhänge
+Kissen,das,cojín,sustantivo,hogar,Das Kissen ist weich.,Kissen
+Arbeit,die,trabajo,sustantivo,trabajo,Die Arbeit ist schwer.,Arbeiten
+Büro,das,oficina,sustantivo,trabajo,Das Büro ist modern.,Büros
+Chef,der,jefe,sustantivo,trabajo,Der Chef ist streng.,Chefs
+Kollege,der,colega,sustantivo,trabajo,Der Kollege ist nett.,Kollegen
+Kollegin,die,colega (f),sustantivo,trabajo,Die Kollegin ist freundlich.,Kolleginnen
+Computer,der,computadora,sustantivo,trabajo,Der Computer ist neu.,Computer
+Schreibtisch,der,escritorio,sustantivo,trabajo,Der Schreibtisch ist groß.,Schreibtische
+Telefon,das,teléfono,sustantivo,trabajo,Das Telefon klingelt.,Telefone
+E-Mail,die,correo electrónico,sustantivo,trabajo,Die E-Mail ist wichtig.,E-Mails
+Besprechung,die,reunión,sustantivo,trabajo,Die Besprechung ist lang.,Besprechungen
+Termin,der,cita,sustantivo,trabajo,Der Termin ist morgen.,Termine
+Bericht,der,informe,sustantivo,trabajo,Der Bericht ist fertig.,Berichte
+Projekt,das,proyecto,sustantivo,trabajo,Das Projekt ist interessant.,Projekte
+Kunde,der,cliente,sustantivo,trabajo,Der Kunde wartet.,Kunden
+Kundin,die,clienta,sustantivo,trabajo,Die Kundin fragt.,Kundinnen
+Vertrag,der,contrato,sustantivo,trabajo,Der Vertrag ist gültig.,Verträge
+Gehalt,das,salario,sustantivo,trabajo,Das Gehalt ist gut.,Gehälter
+Firma,die,empresa,sustantivo,trabajo,Die Firma wächst.,Firmen
+Abteilung,die,departamento,sustantivo,trabajo,Die Abteilung ist groß.,Abteilungen
+Mitarbeiter,der,empleado,sustantivo,trabajo,Der Mitarbeiter arbeitet viel.,Mitarbeiter
+Mitarbeiterin,die,empleada,sustantivo,trabajo,Die Mitarbeiterin ist kompetent.,Mitarbeiterinnen
+Aufgabe,die,tarea,sustantivo,trabajo,Die Aufgabe ist schwierig.,Aufgaben
+Konferenz,die,conferencia,sustantivo,trabajo,Die Konferenz beginnt bald.,Konferenzen
+Drucker,der,impresora,sustantivo,trabajo,Der Drucker funktioniert nicht.,Drucker
+Akte,die,expediente,sustantivo,trabajo,Die Akte ist wichtig.,Akten
+Rechnung,die,factura,sustantivo,trabajo,Die Rechnung ist bezahlt.,Rechnungen
+Urlaub,der,vacaciones,sustantivo,trabajo,Der Urlaub ist kurz.,Urlaube
+Pause,die,descanso,sustantivo,trabajo,Die Pause ist kurz.,Pausen
+Bewerbung,die,solicitud,sustantivo,trabajo,Die Bewerbung ist erfolgreich.,Bewerbungen
+Interview,das,entrevista,sustantivo,trabajo,Das Interview ist morgen.,Interviews
+Zug,der,tren,sustantivo,viajes,Der Zug kommt pünktlich.,Züge
+Bus,der,autobús,sustantivo,viajes,Der Bus ist voll.,Busse
+Auto,das,auto,sustantivo,viajes,Das Auto ist schnell.,Autos
+Flugzeug,das,avión,sustantivo,viajes,Das Flugzeug fliegt hoch.,Flugzeuge
+Flughafen,der,aeropuerto,sustantivo,viajes,Der Flughafen ist groß.,Flughäfen
+Bahnhof,der,estación de tren,sustantivo,viajes,Der Bahnhof ist zentral.,Bahnhöfe
+Fahrkarte,die,boleto,sustantivo,viajes,Die Fahrkarte ist teuer.,Fahrkarten
+Koffer,der,maleta,sustantivo,viajes,Der Koffer ist schwer.,Koffer
+Reisepass,der,pasaporte,sustantivo,viajes,Der Reisepass ist gültig.,Reisepässe
+Hotel,das,hotel,sustantivo,viajes,Das Hotel ist komfortabel.,Hotels
+Karte,die,mapa,sustantivo,viajes,Die Karte zeigt den Weg.,Karten
+Straße,die,calle,sustantivo,viajes,Die Straße ist lang.,Straßen
+Fahrrad,das,bicicleta,sustantivo,viajes,Das Fahrrad ist neu.,Fahrräder
+Taxi,das,taxi,sustantivo,viajes,Das Taxi wartet.,Taxis
+Schiff,das,barco,sustantivo,viajes,Das Schiff fährt langsam.,Schiffe
+Ticket,das,boleto,sustantivo,viajes,Das Ticket ist günstig.,Tickets
+Gepäck,das,equipaje,sustantivo,viajes,Das Gepäck ist schwer.,Gepäck
+Reise,die,viaje,sustantivo,viajes,Die Reise ist lang.,Reisen
+Ausflug,der,excursión,sustantivo,viajes,Der Ausflug war schön.,Ausflüge
+Ziel,das,destino,sustantivo,viajes,Das Ziel ist nah.,Ziele
+Abfahrt,die,salida,sustantivo,viajes,Die Abfahrt ist um acht.,Abfahrten
+Ankunft,die,llegada,sustantivo,viajes,Die Ankunft ist verspätet.,Ankünfte
+Verspätung,die,retraso,sustantivo,viajes,Die Verspätung ist ärgerlich.,Verspätungen
+Grenze,die,frontera,sustantivo,viajes,Die Grenze ist nah.,Grenzen
+Landkarte,die,mapa de país,sustantivo,viajes,Die Landkarte ist alt.,Landkarten
+Fahrer,der,conductor,sustantivo,viajes,Der Fahrer ist müde.,Fahrer
+Passagier,der,pasajero,sustantivo,viajes,Der Passagier schläft.,Passagiere
+Sitzplatz,der,asiento,sustantivo,viajes,Der Sitzplatz ist bequem.,Sitzplätze
+Ausweis,der,identificación,sustantivo,viajes,Der Ausweis ist neu.,Ausweise
+Urlaubsort,der,destino de vacaciones,sustantivo,viajes,Der Urlaubsort ist schön.,Urlaubsorte

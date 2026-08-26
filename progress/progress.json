@@ -1,10 +1,10 @@
 {
   "palabras": {
     "tür|puerta": {
-      "aciertos": 0,
+      "aciertos": 2,
       "fallos": 3,
-      "ultimo_repaso": "2026-08-25T21:14:40.213236",
-      "proximo_repaso": "2026-08-26T21:14:40.213236"
+      "ultimo_repaso": "2026-08-26T13:21:42.117888",
+      "proximo_repaso": "2026-08-27T13:21:42.117888"
     },
     "tür|puerta|articulo": {
       "aciertos": 0,
@@ -37,10 +37,10 @@
       "proximo_repaso": "2026-08-26T20:43:44.688206"
     },
     "haus|casa": {
-      "aciertos": 0,
+      "aciertos": 2,
       "fallos": 3,
-      "ultimo_repaso": "2026-08-25T21:14:40.213164",
-      "proximo_repaso": "2026-08-26T21:14:40.213164"
+      "ultimo_repaso": "2026-08-26T13:13:37.913558",
+      "proximo_repaso": "2026-08-27T13:13:37.913558"
     },
     "haus|casa|articulo": {
       "aciertos": 2,
@@ -127,10 +127,10 @@
       "proximo_repaso": "2026-08-26T21:18:49.632513"
     },
     "tür|puerta|declinacion|akkusativ": {
-      "aciertos": 2,
-      "fallos": 2,
-      "ultimo_repaso": "2026-08-26T12:49:02.308059",
-      "proximo_repaso": "2026-08-27T12:49:02.308059"
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-25T21:18:47.179570",
+      "proximo_repaso": "2026-08-26T21:18:47.179570"
     },
     "tür|puerta|declinacion|dativ": {
       "aciertos": 0,
@@ -139,10 +139,10 @@
       "proximo_repaso": "2026-08-27T01:49:58.916306"
     },
     "tisch|mesa|declinacion|dativ": {
-      "aciertos": 2,
+      "aciertos": 1,
       "fallos": 2,
-      "ultimo_repaso": "2026-08-26T12:49:16.317835",
-      "proximo_repaso": "2026-08-27T12:49:16.317835"
+      "ultimo_repaso": "2026-08-26T01:49:58.916352",
+      "proximo_repaso": "2026-08-27T01:49:58.916352"
     },
     "haus|casa|caso": {
       "aciertos": 0,
@@ -151,10 +151,10 @@
       "proximo_repaso": "2026-08-27T01:49:54.451985"
     },
     "haus|casa|declinacion|akkusativ": {
-      "aciertos": 2,
+      "aciertos": 0,
       "fallos": 3,
-      "ultimo_repaso": "2026-08-26T12:48:51.104652",
-      "proximo_repaso": "2026-08-27T12:48:51.104652"
+      "ultimo_repaso": "2026-08-26T18:45:53.827825",
+      "proximo_repaso": "2026-08-27T18:45:53.827825"
     },
     "tisch|mesa|caso": {
       "aciertos": 1,
@@ -179,6 +179,72 @@
       "fallos": 1,
       "ultimo_repaso": "2026-08-26T18:45:53.827668",
       "proximo_repaso": "2026-08-27T18:45:53.827668"
+    },
+    "teppich|alfombra": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-26T13:13:32.834453",
+      "proximo_repaso": "2026-08-27T13:13:32.834453"
+    },
+    "gepäck|equipaje": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-26T13:13:41.444539",
+      "proximo_repaso": "2026-08-27T13:13:41.444539"
+    },
+    "regal|estante": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-26T13:13:45.780899",
+      "proximo_repaso": "2026-08-28T13:13:45.780899"
+    },
+    "schlafzimmer|dormitorio": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-26T13:13:53.960840",
+      "proximo_repaso": "2026-08-27T13:13:53.960840"
+    },
+    "wasser|agua": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-26T13:14:42.280183",
+      "proximo_repaso": "2026-08-28T13:14:42.280183"
+    },
+    "urlaubsort|destino de vacaciones": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-26T13:14:44.479009",
+      "proximo_repaso": "2026-08-27T13:14:44.479009"
+    },
+    "interview|entrevista": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-26T13:21:39.393558",
+      "proximo_repaso": "2026-08-28T13:21:39.393558"
+    },
+    "computer|computadora": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-26T13:21:45.346611",
+      "proximo_repaso": "2026-08-28T13:21:45.346611"
+    },
+    "flughafen|aeropuerto": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-26T13:21:51.458510",
+      "proximo_repaso": "2026-08-28T13:21:51.458510"
+    },
+    "brot|pan": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-26T13:21:53.511765",
+      "proximo_repaso": "2026-08-28T13:21:53.511765"
+    },
+    "dusche|ducha": {
+      "aciertos": 1,
+      "fallos": 0,
+      "ultimo_repaso": "2026-08-26T13:21:59.047133",
+      "proximo_repaso": "2026-08-28T13:21:59.047133"
     }
   }
 }
