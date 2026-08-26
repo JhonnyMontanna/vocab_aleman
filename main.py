@@ -5,6 +5,7 @@ import random
 from core import config
 from core.loader import cargar_vocabulario
 from core.verb_loader import cargar_verbos, PRONOMBRES
+from core.trigger_loader import cargar_disparadores
 from core.session_setup import (
     elegir_direccion, elegir_formato, elegir_tipos, elegir_tiempos, elegir_casos, filtrar_por_tipo,
 )
@@ -114,30 +115,38 @@ def sesion_plurales(vocabulario, progreso):
     print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
 
 
-def sesion_declinacion(vocabulario, progreso):
+def sesion_declinacion(vocabulario, progreso, disparadores):
     sustantivos = [p for p in vocabulario if p["tipo"] == "sustantivo"]
     if not sustantivos:
         print("No hay sustantivos en el vocabulario.\n")
         return
 
     casos = elegir_casos()
+    disparadores_filtrados = [d for d in disparadores if d["caso"] in casos]
+    if not disparadores_filtrados:
+        print("Ningún disparador tiene esos casos, se usan todos.\n")
+        disparadores_filtrados = disparadores
+
     formato_sesion = elegir_formato()
-    palabras = elegir_palabras(sustantivos, progreso, config.PALABRAS_POR_SESION)
+    cantidad = min(config.PALABRAS_POR_SESION or len(sustantivos), len(sustantivos))
     correctas = 0
 
-    for palabra in palabras:
-        caso = random.choice(casos)
+    for _ in range(cantidad):
+        disparador = random.choice(disparadores_filtrados)
+        sustantivo = random.choice(sustantivos)
         formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
 
         if formato == "libre":
-            acerto = declension.preguntar_libre(palabra, caso)
+            acerto_caso, acerto_articulo = declension.preguntar_libre(disparador, sustantivo)
+            registrar_resultado(progreso, f"{sustantivo['id']}|caso", acerto_caso)
+            registrar_resultado(progreso, f"{sustantivo['id']}|declinacion|{disparador['caso']}", acerto_articulo)
+            correctas += 1 if (acerto_caso and acerto_articulo) else 0
         else:
-            acerto = declension.preguntar_multiple(palabra, caso)
+            acerto = declension.preguntar_multiple(disparador, sustantivo)
+            registrar_resultado(progreso, f"{sustantivo['id']}|declinacion|{disparador['caso']}", acerto)
+            correctas += acerto
 
-        registrar_resultado(progreso, f"{palabra['id']}|declinacion|{caso}", acerto)
-        correctas += acerto
-
-    print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
+    print(f"Sesión terminada: {correctas}/{cantidad} correctas.\n")
 
 
 def menu():
@@ -155,6 +164,7 @@ def menu():
 def main():
     vocabulario = cargar_vocabulario(config.RUTA_CSV)
     verbos = cargar_verbos(config.RUTA_CSV_VERBOS)
+    disparadores = cargar_disparadores(config.RUTA_CSV_DISPARADORES)
     progreso = cargar_progreso(config.RUTA_PROGRESO)
 
     while True:
@@ -173,7 +183,7 @@ def main():
             sesion_plurales(vocabulario, progreso)
             guardar_progreso(config.RUTA_PROGRESO, progreso)
         elif opcion == "5":
-            sesion_declinacion(vocabulario, progreso)
+            sesion_declinacion(vocabulario, progreso, disparadores)
             guardar_progreso(config.RUTA_PROGRESO, progreso)
         elif opcion == "6":
             stats.mostrar_estadisticas(vocabulario)

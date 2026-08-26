@@ -1,0 +1,15 @@
+texto_plantilla,caso,tipo,disparador
+Ich sehe ___ {sustantivo}.,akkusativ,verbo,sehen
+Ich habe ___ {sustantivo}.,akkusativ,verbo,haben
+Ich helfe ___ {sustantivo}.,dativ,verbo,helfen
+Ich danke ___ {sustantivo}.,dativ,verbo,danken
+Das ist für ___ {sustantivo}.,akkusativ,preposicion,für
+Ich gehe durch ___ {sustantivo}.,akkusativ,preposicion,durch
+Ich gehe mit ___ {sustantivo}.,dativ,preposicion,mit
+Ich komme aus ___ {sustantivo}.,dativ,preposicion,aus
+Ich stelle die Tasse auf ___ {sustantivo}.,akkusativ,preposicion_mixta,auf (movimiento)
+Die Tasse steht auf ___ {sustantivo}.,dativ,preposicion_mixta,auf (ubicación)
+Ich lege das Buch in ___ {sustantivo}.,akkusativ,preposicion_mixta,in (movimiento)
+Das Buch liegt in ___ {sustantivo}.,dativ,preposicion_mixta,in (ubicación)
+___ {sustantivo} ist hier.,nominativ,rol_gramatical,sujeto
+Das ist die Farbe ___ {sustantivo}.,genitiv,rol_gramatical,posesion
