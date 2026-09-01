@@ -1,10 +1,10 @@
 {
   "palabras": {
     "tür|puerta": {
-      "aciertos": 2,
+      "aciertos": 0,
       "fallos": 3,
-      "ultimo_repaso": "2026-08-26T13:21:42.117888",
-      "proximo_repaso": "2026-08-27T13:21:42.117888"
+      "ultimo_repaso": "2026-08-25T21:14:40.213236",
+      "proximo_repaso": "2026-08-26T21:14:40.213236"
     },
     "tür|puerta|articulo": {
       "aciertos": 0,
@@ -37,10 +37,10 @@
       "proximo_repaso": "2026-08-26T20:43:44.688206"
     },
     "haus|casa": {
-      "aciertos": 2,
+      "aciertos": 0,
       "fallos": 3,
-      "ultimo_repaso": "2026-08-26T13:13:37.913558",
-      "proximo_repaso": "2026-08-27T13:13:37.913558"
+      "ultimo_repaso": "2026-08-25T21:14:40.213164",
+      "proximo_repaso": "2026-08-26T21:14:40.213164"
     },
     "haus|casa|articulo": {
       "aciertos": 2,
@@ -180,71 +180,125 @@
       "ultimo_repaso": "2026-08-26T18:45:53.827668",
       "proximo_repaso": "2026-08-27T18:45:53.827668"
     },
-    "teppich|alfombra": {
+    "hören|perfekt|sie": {
       "aciertos": 0,
       "fallos": 1,
-      "ultimo_repaso": "2026-08-26T13:13:32.834453",
-      "proximo_repaso": "2026-08-27T13:13:32.834453"
+      "ultimo_repaso": "2026-08-27T04:44:06.004657",
+      "proximo_repaso": "2026-08-28T04:44:06.004657"
     },
-    "gepäck|equipaje": {
+    "schreiben|presente|er": {
       "aciertos": 0,
       "fallos": 1,
-      "ultimo_repaso": "2026-08-26T13:13:41.444539",
-      "proximo_repaso": "2026-08-27T13:13:41.444539"
+      "ultimo_repaso": "2026-08-27T04:44:06.004769",
+      "proximo_repaso": "2026-08-28T04:44:06.004769"
     },
-    "regal|estante": {
-      "aciertos": 1,
-      "fallos": 0,
-      "ultimo_repaso": "2026-08-26T13:13:45.780899",
-      "proximo_repaso": "2026-08-28T13:13:45.780899"
-    },
-    "schlafzimmer|dormitorio": {
+    "leben|perfekt|er": {
       "aciertos": 0,
       "fallos": 1,
-      "ultimo_repaso": "2026-08-26T13:13:53.960840",
-      "proximo_repaso": "2026-08-27T13:13:53.960840"
+      "ultimo_repaso": "2026-08-27T04:44:06.004789",
+      "proximo_repaso": "2026-08-28T04:44:06.004789"
     },
-    "wasser|agua": {
-      "aciertos": 1,
-      "fallos": 0,
-      "ultimo_repaso": "2026-08-26T13:14:42.280183",
-      "proximo_repaso": "2026-08-28T13:14:42.280183"
-    },
-    "urlaubsort|destino de vacaciones": {
+    "anrufen|perfekt|sie": {
       "aciertos": 0,
       "fallos": 1,
-      "ultimo_repaso": "2026-08-26T13:14:44.479009",
-      "proximo_repaso": "2026-08-27T13:14:44.479009"
+      "ultimo_repaso": "2026-08-27T04:44:06.004803",
+      "proximo_repaso": "2026-08-28T04:44:06.004803"
     },
-    "interview|entrevista": {
-      "aciertos": 1,
-      "fallos": 0,
-      "ultimo_repaso": "2026-08-26T13:21:39.393558",
-      "proximo_repaso": "2026-08-28T13:21:39.393558"
+    "gehen|preterito|ich": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004816",
+      "proximo_repaso": "2026-08-28T04:44:06.004816"
     },
-    "computer|computadora": {
-      "aciertos": 1,
-      "fallos": 0,
-      "ultimo_repaso": "2026-08-26T13:21:45.346611",
-      "proximo_repaso": "2026-08-28T13:21:45.346611"
+    "wohnen|presente|wir": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004828",
+      "proximo_repaso": "2026-08-28T04:44:06.004828"
     },
-    "flughafen|aeropuerto": {
-      "aciertos": 1,
-      "fallos": 0,
-      "ultimo_repaso": "2026-08-26T13:21:51.458510",
-      "proximo_repaso": "2026-08-28T13:21:51.458510"
+    "trinken|presente|wir": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004839",
+      "proximo_repaso": "2026-08-28T04:44:06.004839"
     },
-    "brot|pan": {
-      "aciertos": 1,
-      "fallos": 0,
-      "ultimo_repaso": "2026-08-26T13:21:53.511765",
-      "proximo_repaso": "2026-08-28T13:21:53.511765"
+    "gehen|preterito|wir": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004850",
+      "proximo_repaso": "2026-08-28T04:44:06.004850"
     },
-    "dusche|ducha": {
-      "aciertos": 1,
-      "fallos": 0,
-      "ultimo_repaso": "2026-08-26T13:21:59.047133",
-      "proximo_repaso": "2026-08-28T13:21:59.047133"
+    "essen|presente|du": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004861",
+      "proximo_repaso": "2026-08-28T04:44:06.004861"
+    },
+    "kaufen|perfekt|du": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004872",
+      "proximo_repaso": "2026-08-28T04:44:06.004872"
+    },
+    "fahren|presente|sie": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004883",
+      "proximo_repaso": "2026-08-28T04:44:06.004883"
+    },
+    "helfen|preterito|ihr": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004894",
+      "proximo_repaso": "2026-08-28T04:44:06.004894"
+    },
+    "kaufen|preterito|sie": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004906",
+      "proximo_repaso": "2026-08-28T04:44:06.004906"
+    },
+    "suchen|perfekt|du": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004917",
+      "proximo_repaso": "2026-08-28T04:44:06.004917"
+    },
+    "wissen|presente|du": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-08-27T04:44:06.004964",
+      "proximo_repaso": "2026-08-28T04:44:06.004964"
+    },
+    "das heißt... (d.h.)|eso significa...": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-01T21:53:39.157610",
+      "proximo_repaso": "2026-09-02T21:53:39.157610"
+    },
+    "alles in ordnung?|¿todo bien?": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-01T21:53:39.157640",
+      "proximo_repaso": "2026-09-02T21:53:39.157640"
+    },
+    "die nerven verlieren|perder los nervios": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-01T21:53:39.157655",
+      "proximo_repaso": "2026-09-02T21:53:39.157655"
+    },
+    "ein kind bekommen|tener un bebé": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-01T21:53:39.157666",
+      "proximo_repaso": "2026-09-02T21:53:39.157666"
+    },
+    "zusammen sein|estar juntos": {
+      "aciertos": 0,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-01T21:53:39.157676",
+      "proximo_repaso": "2026-09-02T21:53:39.157676"
     }
   }
 }

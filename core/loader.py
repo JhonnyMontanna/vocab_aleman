@@ -55,10 +55,7 @@ def _normalizar_fila(fila, num_linea):
         raise PalabraInvalidaError(
             f"Línea {num_linea}: sustantivo '{palabra}' sin articulo der/die/das válido."
         )
-    if tipo == "sustantivo" and not plural:
-        raise PalabraInvalidaError(
-            f"Línea {num_linea}: sustantivo '{palabra}' sin plural."
-        )
+    # plural vacío = "nur Singular" (sustantivo sin plural natural), es válido
 
     return {
         "palabra_alemana": palabra,

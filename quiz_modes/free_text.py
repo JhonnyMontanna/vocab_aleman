@@ -9,7 +9,7 @@ def preguntar(palabra, validacion_estricta, direccion):
     else:
         pregunta, esperado, idioma_respuesta = palabra["palabra_alemana"], palabra["traduccion_es"], "español"
 
-    respuesta = input(f"Traduce a {idioma_respuesta}: {pregunta}\n> ")
+    respuesta = input(f"[{palabra['tipo']}] Traduce a {idioma_respuesta}: {pregunta}\n> ")
     acerto = es_correcta(respuesta, esperado, validacion_estricta)
 
     if acerto:

@@ -16,7 +16,7 @@ def preguntar(palabra, pool, direccion):
     opciones = distractores + [correcta]
     random.shuffle(opciones)
 
-    print(f"Traduce a {idioma_respuesta}: {palabra[campo_pregunta]}")
+    print(f"[{palabra['tipo']}] Traduce a {idioma_respuesta}: {palabra[campo_pregunta]}")
     for i, opcion in enumerate(opciones, start=1):
         print(f"  {i}. {opcion}")
 

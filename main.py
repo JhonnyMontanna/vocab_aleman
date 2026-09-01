@@ -93,9 +93,9 @@ def sesion_conjugacion(verbos, progreso):
 
 
 def sesion_plurales(vocabulario, progreso):
-    sustantivos = [p for p in vocabulario if p["tipo"] == "sustantivo"]
+    sustantivos = [p for p in vocabulario if p["tipo"] == "sustantivo" and p["plural"]]
     if not sustantivos:
-        print("No hay sustantivos en el vocabulario.\n")
+        print("No hay sustantivos con plural en el vocabulario.\n")
         return
 
     formato_sesion = elegir_formato()
