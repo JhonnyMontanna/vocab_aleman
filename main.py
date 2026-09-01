@@ -7,7 +7,8 @@ from core.loader import cargar_vocabulario
 from core.verb_loader import cargar_verbos, PRONOMBRES
 from core.trigger_loader import cargar_disparadores
 from core.session_setup import (
-    elegir_direccion, elegir_formato, elegir_tipos, elegir_tiempos, elegir_casos, filtrar_por_tipo,
+    elegir_direccion, elegir_formato, elegir_tipos, elegir_tiempos, elegir_casos,
+    elegir_categorias, filtrar_por_categoria, elegir_cantidad, filtrar_por_tipo,
 )
 from progress.tracker import cargar_progreso, guardar_progreso, registrar_resultado, peso_prioridad
 from quiz_modes import free_text, multiple_choice, article_quiz, conjugation, plural, declension
@@ -23,12 +24,15 @@ def elegir_palabras(pool, progreso, cantidad):
 
 
 def sesion_vocabulario(vocabulario, progreso):
-    tipos = elegir_tipos(vocabulario)
-    pool = filtrar_por_tipo(vocabulario, tipos)
+    categorias = elegir_categorias(vocabulario)
+    pool_categoria = filtrar_por_categoria(vocabulario, categorias)
+    tipos = elegir_tipos(pool_categoria)
+    pool = filtrar_por_tipo(pool_categoria, tipos)
     direccion_sesion = elegir_direccion()
     formato_sesion = elegir_formato()
+    cantidad = elegir_cantidad(len(pool))
 
-    palabras = elegir_palabras(pool, progreso, config.PALABRAS_POR_SESION)
+    palabras = elegir_palabras(pool, progreso, cantidad)
     correctas = 0
 
     for palabra in palabras:
@@ -47,13 +51,16 @@ def sesion_vocabulario(vocabulario, progreso):
 
 
 def sesion_articulos(vocabulario, progreso):
-    sustantivos = [p for p in vocabulario if p["tipo"] == "sustantivo"]
+    categorias = elegir_categorias(vocabulario)
+    pool_categoria = filtrar_por_categoria(vocabulario, categorias)
+    sustantivos = [p for p in pool_categoria if p["tipo"] == "sustantivo"]
     if not sustantivos:
-        print("No hay sustantivos en el vocabulario.\n")
+        print("No hay sustantivos en esa categoría.\n")
         return
 
     formato_sesion = elegir_formato()
-    palabras = elegir_palabras(sustantivos, progreso, config.PALABRAS_POR_SESION)
+    cantidad = elegir_cantidad(len(sustantivos))
+    palabras = elegir_palabras(sustantivos, progreso, cantidad)
     correctas = 0
 
     for palabra in palabras:
@@ -72,8 +79,9 @@ def sesion_articulos(vocabulario, progreso):
 def sesion_conjugacion(verbos, progreso):
     tiempos = elegir_tiempos()
     formato_sesion = elegir_formato()
+    cantidad = elegir_cantidad(len(verbos))
 
-    verbos_sesion = elegir_palabras(verbos, progreso, config.PALABRAS_POR_SESION)
+    verbos_sesion = elegir_palabras(verbos, progreso, cantidad)
     correctas = 0
 
     for verbo in verbos_sesion:
@@ -93,13 +101,16 @@ def sesion_conjugacion(verbos, progreso):
 
 
 def sesion_plurales(vocabulario, progreso):
-    sustantivos = [p for p in vocabulario if p["tipo"] == "sustantivo" and p["plural"]]
+    categorias = elegir_categorias(vocabulario)
+    pool_categoria = filtrar_por_categoria(vocabulario, categorias)
+    sustantivos = [p for p in pool_categoria if p["tipo"] == "sustantivo" and p["plural"]]
     if not sustantivos:
-        print("No hay sustantivos con plural en el vocabulario.\n")
+        print("No hay sustantivos con plural en esa categoría.\n")
         return
 
     formato_sesion = elegir_formato()
-    palabras = elegir_palabras(sustantivos, progreso, config.PALABRAS_POR_SESION)
+    cantidad = elegir_cantidad(len(sustantivos))
+    palabras = elegir_palabras(sustantivos, progreso, cantidad)
     correctas = 0
 
     for palabra in palabras:
@@ -116,9 +127,11 @@ def sesion_plurales(vocabulario, progreso):
 
 
 def sesion_declinacion(vocabulario, progreso, disparadores):
-    sustantivos = [p for p in vocabulario if p["tipo"] == "sustantivo"]
+    categorias = elegir_categorias(vocabulario)
+    pool_categoria = filtrar_por_categoria(vocabulario, categorias)
+    sustantivos = [p for p in pool_categoria if p["tipo"] == "sustantivo"]
     if not sustantivos:
-        print("No hay sustantivos en el vocabulario.\n")
+        print("No hay sustantivos en esa categoría.\n")
         return
 
     casos = elegir_casos()
@@ -128,12 +141,12 @@ def sesion_declinacion(vocabulario, progreso, disparadores):
         disparadores_filtrados = disparadores
 
     formato_sesion = elegir_formato()
-    cantidad = min(config.PALABRAS_POR_SESION or len(sustantivos), len(sustantivos))
+    cantidad = elegir_cantidad(len(sustantivos))
+    palabras = elegir_palabras(sustantivos, progreso, cantidad)
     correctas = 0
 
-    for _ in range(cantidad):
+    for sustantivo in palabras:
         disparador = random.choice(disparadores_filtrados)
-        sustantivo = random.choice(sustantivos)
         formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
 
         if formato == "libre":

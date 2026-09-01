@@ -47,6 +47,56 @@ def filtrar_por_tipo(vocabulario, tipos):
     return filtrado
 
 
+def elegir_categorias(vocabulario):
+    categorias_disponibles = sorted({p["categoria"] for p in vocabulario if p["categoria"]})
+    if not categorias_disponibles:
+        return []
+
+    print("Categorías (temas) a incluir:")
+    for i, cat in enumerate(categorias_disponibles, start=1):
+        print(f"  {i}. {cat}")
+    print(f"  {len(categorias_disponibles) + 1}. Todas")
+    print("Elige una o varias separadas por coma, o 'todas':")
+    entrada = input("> ").strip().lower()
+
+    if entrada in ("todas", str(len(categorias_disponibles) + 1), ""):
+        return categorias_disponibles
+
+    seleccion = []
+    for parte in entrada.split(","):
+        parte = parte.strip()
+        if parte.isdigit() and 1 <= int(parte) <= len(categorias_disponibles):
+            seleccion.append(categorias_disponibles[int(parte) - 1])
+    return seleccion or categorias_disponibles
+
+
+def filtrar_por_categoria(vocabulario, categorias):
+    if not categorias:
+        return vocabulario
+    filtrado = [p for p in vocabulario if p["categoria"] in categorias]
+    if not filtrado:
+        print("Ninguna categoría seleccionada tiene palabras, se usa todo el vocabulario.\n")
+        return vocabulario
+    return filtrado
+
+
+def elegir_cantidad(tope):
+    """tope = tamaño del pool disponible tras los filtros anteriores."""
+    from core import config
+
+    default = min(config.PALABRAS_POR_SESION, tope) if config.PALABRAS_POR_SESION else tope
+    print(f"¿Cuántas preguntas quieres? (Enter para {default}, máximo {tope})")
+    entrada = input("> ").strip()
+
+    if not entrada:
+        return default
+    if entrada.isdigit() and int(entrada) > 0:
+        return min(int(entrada), tope)
+
+    print("Cantidad inválida, se usa el valor por defecto.\n")
+    return default
+
+
 def elegir_tiempos():
     from quiz_modes.conjugation import TIEMPOS, TIEMPO_LABEL
 

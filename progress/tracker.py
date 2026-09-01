@@ -42,14 +42,26 @@ def _calcular_proximo_repaso(entrada, ahora):
 
 
 def peso_prioridad(progreso, id_palabra, factor_prioridad_fallos):
-    """Palabras con más fallos o pendientes de repaso pesan más al elegir preguntas."""
-    entrada = progreso["palabras"].get(id_palabra)
-    if entrada is None:
+    """Palabras con más fallos o pendientes de repaso pesan más al elegir preguntas.
+
+    Los distintos modos guardan resultados bajo claves compuestas
+    (ej. "tisch|mesa|articulo", "tisch|mesa|declinacion|dativ"), así que
+    se agregan todas las que pertenecen a la misma palabra base.
+    """
+    entradas = [
+        v for k, v in progreso["palabras"].items()
+        if k == id_palabra or k.startswith(id_palabra + "|")
+    ]
+    if not entradas:
         return 1  # palabra nunca vista: prioridad normal
 
-    peso = 1 + entrada["fallos"] * factor_prioridad_fallos
-    if entrada["proximo_repaso"]:
-        vencida = datetime.fromisoformat(entrada["proximo_repaso"]) <= datetime.now()
-        if vencida:
-            peso *= 2
+    fallos_totales = sum(e["fallos"] for e in entradas)
+    peso = 1 + fallos_totales * factor_prioridad_fallos
+
+    vencida = any(
+        e["proximo_repaso"] and datetime.fromisoformat(e["proximo_repaso"]) <= datetime.now()
+        for e in entradas
+    )
+    if vencida:
+        peso *= 2
     return peso
