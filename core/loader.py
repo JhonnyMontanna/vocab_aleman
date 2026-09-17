@@ -23,7 +23,7 @@ def cargar_vocabulario(ruta_csv):
     if not os.path.exists(ruta_csv):
         raise FileNotFoundError(f"No se encontró el CSV: {ruta_csv}")
 
-    with open(ruta_csv, encoding="utf-8") as f:
+    with open(ruta_csv, encoding="utf-8-sig") as f:
         lector = csv.DictReader(f)
         _validar_columnas(lector.fieldnames)
         palabras = [_normalizar_fila(fila, i) for i, fila in enumerate(lector, start=2)]

@@ -27,7 +27,8 @@ def _forma_esperada(verbo, pronombre, tiempo):
 
 
 def _texto_pregunta(verbo, pronombre, tiempo):
-    return f"{PRONOMBRE_LABEL[pronombre]} ... ({verbo['infinitivo'].capitalize()}) {TIEMPO_CORTO[tiempo]}"
+    etiqueta = f" (separable: {verbo['prefijo']})" if verbo["separable"] else ""
+    return f"{PRONOMBRE_LABEL[pronombre]} ... ({verbo['infinitivo'].capitalize()}){etiqueta} {TIEMPO_CORTO[tiempo]}"
 
 
 def preguntar_libre(verbo, pronombre, tiempo, validacion_estricta):

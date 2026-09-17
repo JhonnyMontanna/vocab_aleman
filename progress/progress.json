@@ -7,10 +7,10 @@
       "proximo_repaso": "2026-08-26T21:14:40.213236"
     },
     "tür|puerta|articulo": {
-      "aciertos": 0,
+      "aciertos": 4,
       "fallos": 4,
-      "ultimo_repaso": "2026-08-25T20:43:44.688294",
-      "proximo_repaso": "2026-08-26T20:43:44.688294"
+      "ultimo_repaso": "2026-09-17T13:35:30.286826",
+      "proximo_repaso": "2026-09-18T13:35:30.286826"
     },
     "gehen|ir": {
       "aciertos": 0,
@@ -31,10 +31,10 @@
       "proximo_repaso": "2026-08-26T21:14:40.213188"
     },
     "tisch|mesa|articulo": {
-      "aciertos": 2,
+      "aciertos": 4,
       "fallos": 2,
-      "ultimo_repaso": "2026-08-25T20:43:44.688206",
-      "proximo_repaso": "2026-08-26T20:43:44.688206"
+      "ultimo_repaso": "2026-09-17T13:35:44.519337",
+      "proximo_repaso": "2026-09-21T13:35:44.519337"
     },
     "haus|casa": {
       "aciertos": 0,
@@ -43,10 +43,10 @@
       "proximo_repaso": "2026-08-26T21:14:40.213164"
     },
     "haus|casa|articulo": {
-      "aciertos": 2,
+      "aciertos": 5,
       "fallos": 2,
-      "ultimo_repaso": "2026-08-25T20:43:44.688171",
-      "proximo_repaso": "2026-08-26T20:43:44.688171"
+      "ultimo_repaso": "2026-09-17T13:35:37.607539",
+      "proximo_repaso": "2026-09-25T13:35:37.607539"
     },
     "haben|preterito|er": {
       "aciertos": 0,
@@ -318,47 +318,113 @@
       "ultimo_repaso": "2026-09-01T22:03:31.941294",
       "proximo_repaso": "2026-09-02T22:03:31.941294"
     },
-    "reise|viaje": {
-      "aciertos": 1,
+    "jacke|chaqueta": {
+      "aciertos": 2,
       "fallos": 0,
-      "ultimo_repaso": "2026-09-01T16:05:26.014893",
-      "proximo_repaso": "2026-09-03T16:05:26.014893"
+      "ultimo_repaso": "2026-09-17T13:33:03.694223",
+      "proximo_repaso": "2026-09-21T13:33:03.694223"
     },
-    "koffer|maleta": {
-      "aciertos": 1,
+    "hose|pantalon": {
+      "aciertos": 3,
       "fallos": 1,
-      "ultimo_repaso": "2026-09-01T16:06:05.500038",
-      "proximo_repaso": "2026-09-02T16:06:05.500038"
+      "ultimo_repaso": "2026-09-17T13:33:32.145916",
+      "proximo_repaso": "2026-09-21T13:33:32.145916"
     },
-    "landkarte|mapa de país": {
-      "aciertos": 0,
+    "mantel|abrigo": {
+      "aciertos": 2,
+      "fallos": 2,
+      "ultimo_repaso": "2026-09-17T13:34:08.057285",
+      "proximo_repaso": "2026-09-18T13:34:08.057285"
+    },
+    "handschuh|guante": {
+      "aciertos": 2,
       "fallos": 1,
-      "ultimo_repaso": "2026-09-01T16:05:33.153023",
-      "proximo_repaso": "2026-09-02T16:05:33.153023"
+      "ultimo_repaso": "2026-09-17T13:33:48.406393",
+      "proximo_repaso": "2026-09-19T13:33:48.406393"
     },
-    "hotel|hotel": {
-      "aciertos": 1,
+    "regenschirm|paraguas": {
+      "aciertos": 2,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-17T13:33:50.954366",
+      "proximo_repaso": "2026-09-19T13:33:50.954366"
+    },
+    "anzug|traje": {
+      "aciertos": 2,
+      "fallos": 2,
+      "ultimo_repaso": "2026-09-17T13:34:12.712227",
+      "proximo_repaso": "2026-09-18T13:34:12.712227"
+    },
+    "hemd|camisa": {
+      "aciertos": 2,
       "fallos": 0,
-      "ultimo_repaso": "2026-09-01T16:05:36.582576",
-      "proximo_repaso": "2026-09-03T16:05:36.582576"
+      "ultimo_repaso": "2026-09-17T13:33:29.481705",
+      "proximo_repaso": "2026-09-21T13:33:29.481705"
     },
-    "gepäck|equipaje": {
-      "aciertos": 1,
+    "stiefel|bota": {
+      "aciertos": 2,
+      "fallos": 3,
+      "ultimo_repaso": "2026-09-17T13:34:21.003354",
+      "proximo_repaso": "2026-09-18T13:34:21.003354"
+    },
+    "pyjama|pijama": {
+      "aciertos": 2,
       "fallos": 1,
-      "ultimo_repaso": "2026-09-01T16:05:48.186552",
-      "proximo_repaso": "2026-09-02T16:05:48.186552"
+      "ultimo_repaso": "2026-09-17T13:34:04.039066",
+      "proximo_repaso": "2026-09-19T13:34:04.039066"
     },
-    "zug|tren": {
-      "aciertos": 1,
+    "orange|naranja|articulo": {
+      "aciertos": 2,
       "fallos": 0,
-      "ultimo_repaso": "2026-09-01T16:05:43.120158",
-      "proximo_repaso": "2026-09-03T16:05:43.120158"
+      "ultimo_repaso": "2026-09-17T13:35:31.909780",
+      "proximo_repaso": "2026-09-21T13:35:31.909780"
     },
-    "fahrkarte|boleto": {
-      "aciertos": 1,
+    "seniorin|persona mayor|articulo": {
+      "aciertos": 2,
+      "fallos": 0,
+      "ultimo_repaso": "2026-09-17T13:35:33.269505",
+      "proximo_repaso": "2026-09-21T13:35:33.269505"
+    },
+    "reis|arroz|articulo": {
+      "aciertos": 2,
       "fallos": 1,
-      "ultimo_repaso": "2026-09-01T16:05:58.802451",
-      "proximo_repaso": "2026-09-02T16:05:58.802451"
+      "ultimo_repaso": "2026-09-17T13:36:03.277021",
+      "proximo_repaso": "2026-09-19T13:36:03.277021"
+    },
+    "überraschung|sorpresa|articulo": {
+      "aciertos": 2,
+      "fallos": 3,
+      "ultimo_repaso": "2026-09-17T13:36:24.228086",
+      "proximo_repaso": "2026-09-18T13:36:24.228086"
+    },
+    "bibliothekar|bibliotecario|articulo": {
+      "aciertos": 2,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-17T13:36:08.018809",
+      "proximo_repaso": "2026-09-19T13:36:08.018809"
+    },
+    "museum|museo|articulo": {
+      "aciertos": 2,
+      "fallos": 0,
+      "ultimo_repaso": "2026-09-17T13:35:49.848387",
+      "proximo_repaso": "2026-09-21T13:35:49.848387"
+    },
+    "verbindung|conexion|articulo": {
+      "aciertos": 2,
+      "fallos": 3,
+      "ultimo_repaso": "2026-09-17T13:36:28.005651",
+      "proximo_repaso": "2026-09-18T13:36:28.005651"
+    },
+    "see|lago|articulo": {
+      "aciertos": 3,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-17T13:36:20.576026",
+      "proximo_repaso": "2026-09-21T13:36:20.576026"
+    },
+    "virus|virus|articulo": {
+      "aciertos": 2,
+      "fallos": 1,
+      "ultimo_repaso": "2026-09-17T13:36:13.806505",
+      "proximo_repaso": "2026-09-19T13:36:13.806505"
     }
   }
 }

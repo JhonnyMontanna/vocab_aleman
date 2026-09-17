@@ -85,7 +85,8 @@ def elegir_cantidad(tope):
     from core import config
 
     default = min(config.PALABRAS_POR_SESION, tope) if config.PALABRAS_POR_SESION else tope
-    print(f"¿Cuántas preguntas quieres? (Enter para {default}, máximo {tope})")
+    print(f"¿Cuántas palabras distintas quieres dominar en esta sesión? "
+          f"(se repiten hasta acertarlas 2 veces seguidas — Enter para {default}, máximo {tope})")
     entrada = input("> ").strip()
 
     if not entrada:

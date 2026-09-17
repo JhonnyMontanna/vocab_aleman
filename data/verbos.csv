@@ -1,49 +1,94 @@
-infinitivo,traduccion_es,auxiliar,participio,pr_ich,pr_du,pr_er,pr_wir,pr_ihr,pr_sie,pt_ich,pt_du,pt_er,pt_wir,pt_ihr,pt_sie
-machen,hacer,haben,gemacht,mache,machst,macht,machen,macht,machen,machte,machtest,machte,machten,machtet,machten
-gehen,ir,sein,gegangen,gehe,gehst,geht,gehen,geht,gehen,ging,gingst,ging,gingen,gingt,gingen
-sehen,ver,haben,gesehen,sehe,siehst,sieht,sehen,seht,sehen,sah,sahst,sah,sahen,saht,sahen
-haben,tener,haben,gehabt,habe,hast,hat,haben,habt,haben,hatte,hattest,hatte,hatten,hattet,hatten
-kommen,venir,sein,gekommen,komme,kommst,kommt,kommen,kommt,kommen,kam,kamst,kam,kamen,kamt,kamen
-essen,comer,haben,gegessen,esse,isst,isst,essen,esst,essen,aß,aßt,aß,aßen,aßt,aßen
-trinken,beber,haben,getrunken,trinke,trinkst,trinkt,trinken,trinkt,trinken,trank,trankst,trank,tranken,trankt,tranken
-sprechen,hablar,haben,gesprochen,spreche,sprichst,spricht,sprechen,sprecht,sprechen,sprach,sprachst,sprach,sprachen,spracht,sprachen
-lesen,leer,haben,gelesen,lese,liest,liest,lesen,lest,lesen,las,last,las,lasen,last,lasen
-schreiben,escribir,haben,geschrieben,schreibe,schreibst,schreibt,schreiben,schreibt,schreiben,schrieb,schriebst,schrieb,schrieben,schriebt,schrieben
-kaufen,comprar,haben,gekauft,kaufe,kaufst,kauft,kaufen,kauft,kaufen,kaufte,kauftest,kaufte,kauften,kauftet,kauften
-verkaufen,vender,haben,verkauft,verkaufe,verkaufst,verkauft,verkaufen,verkauft,verkaufen,verkaufte,verkauftest,verkaufte,verkauften,verkauftet,verkauften
-spielen,jugar,haben,gespielt,spiele,spielst,spielt,spielen,spielt,spielen,spielte,spieltest,spielte,spielten,spieltet,spielten
-arbeiten,trabajar,haben,gearbeitet,arbeite,arbeitest,arbeitet,arbeiten,arbeitet,arbeiten,arbeitete,arbeitetest,arbeitete,arbeiteten,arbeitetet,arbeiteten
-lernen,aprender,haben,gelernt,lerne,lernst,lernt,lernen,lernt,lernen,lernte,lerntest,lernte,lernten,lerntet,lernten
-wohnen,vivir (residir),haben,gewohnt,wohne,wohnst,wohnt,wohnen,wohnt,wohnen,wohnte,wohntest,wohnte,wohnten,wohntet,wohnten
-leben,vivir,haben,gelebt,lebe,lebst,lebt,leben,lebt,leben,lebte,lebtest,lebte,lebten,lebtet,lebten
-lieben,amar,haben,geliebt,liebe,liebst,liebt,lieben,liebt,lieben,liebte,liebtest,liebte,liebten,liebtet,liebten
-hören,escuchar,haben,gehört,höre,hörst,hört,hören,hört,hören,hörte,hörtest,hörte,hörten,hörtet,hörten
-fahren,conducir,sein,gefahren,fahre,fährst,fährt,fahren,fahrt,fahren,fuhr,fuhrst,fuhr,fuhren,fuhrt,fuhren
-laufen,correr,sein,gelaufen,laufe,läufst,läuft,laufen,lauft,laufen,lief,liefst,lief,liefen,lieft,liefen
-fliegen,volar,sein,geflogen,fliege,fliegst,fliegt,fliegen,fliegt,fliegen,flog,flogst,flog,flogen,flogt,flogen
-schwimmen,nadar,sein,geschwommen,schwimme,schwimmst,schwimmt,schwimmen,schwimmt,schwimmen,schwamm,schwammst,schwamm,schwammen,schwammt,schwammen
-schlafen,dormir,haben,geschlafen,schlafe,schläfst,schläft,schlafen,schlaft,schlafen,schlief,schliefst,schlief,schliefen,schlieft,schliefen
-aufstehen,levantarse,sein,aufgestanden,stehe auf,stehst auf,steht auf,stehen auf,steht auf,stehen auf,stand auf,standest auf,stand auf,standen auf,standet auf,standen auf
-anrufen,llamar,haben,angerufen,rufe an,rufst an,ruft an,rufen an,ruft an,rufen an,rief an,riefst an,rief an,riefen an,rieft an,riefen an
-einkaufen,comprar (de compras),haben,eingekauft,kaufe ein,kaufst ein,kauft ein,kaufen ein,kauft ein,kaufen ein,kaufte ein,kauftest ein,kaufte ein,kauften ein,kauftet ein,kauften ein
-mitkommen,acompañar,sein,mitgekommen,komme mit,kommst mit,kommt mit,kommen mit,kommt mit,kommen mit,kam mit,kamst mit,kam mit,kamen mit,kamt mit,kamen mit
-denken,pensar,haben,gedacht,denke,denkst,denkt,denken,denkt,denken,dachte,dachtest,dachte,dachten,dachtet,dachten
-wissen,saber,haben,gewusst,weiß,weißt,weiß,wissen,wisst,wissen,wusste,wusstest,wusste,wussten,wusstet,wussten
-kennen,conocer,haben,gekannt,kenne,kennst,kennt,kennen,kennt,kennen,kannte,kanntest,kannte,kannten,kanntet,kannten
-verstehen,entender,haben,verstanden,verstehe,verstehst,versteht,verstehen,versteht,verstehen,verstand,verstandest,verstand,verstanden,verstandet,verstanden
-finden,encontrar,haben,gefunden,finde,findest,findet,finden,findet,finden,fand,fandest,fand,fanden,fandet,fanden
-suchen,buscar,haben,gesucht,suche,suchst,sucht,suchen,sucht,suchen,suchte,suchtest,suchte,suchten,suchtet,suchten
-bringen,traer,haben,gebracht,bringe,bringst,bringt,bringen,bringt,bringen,brachte,brachtest,brachte,brachten,brachtet,brachten
-nehmen,tomar,haben,genommen,nehme,nimmst,nimmt,nehmen,nehmt,nehmen,nahm,nahmst,nahm,nahmen,nahmt,nahmen
-geben,dar,haben,gegeben,gebe,gibst,gibt,geben,gebt,geben,gab,gabst,gab,gaben,gabt,gaben
-bekommen,recibir,haben,bekommen,bekomme,bekommst,bekommt,bekommen,bekommt,bekommen,bekam,bekamst,bekam,bekamen,bekamt,bekamen
-bleiben,quedarse,sein,geblieben,bleibe,bleibst,bleibt,bleiben,bleibt,bleiben,blieb,bliebst,blieb,blieben,bliebt,blieben
-beginnen,empezar,haben,begonnen,beginne,beginnst,beginnt,beginnen,beginnt,beginnen,begann,begannst,begann,begannen,begannt,begannen
-helfen,ayudar,haben,geholfen,helfe,hilfst,hilft,helfen,helft,helfen,half,halfst,half,halfen,halft,halfen
-tragen,llevar,haben,getragen,trage,trägst,trägt,tragen,tragt,tragen,trug,trugst,trug,trugen,trugt,trugen
-schließen,cerrar,haben,geschlossen,schließe,schließt,schließt,schließen,schließt,schließen,schloss,schlosst,schloss,schlossen,schlosst,schlossen
-öffnen,abrir,haben,geöffnet,öffne,öffnest,öffnet,öffnen,öffnet,öffnen,öffnete,öffnetest,öffnete,öffneten,öffnetet,öffneten
-anbieten,ofrecer; servir,haben,angeboten,biete an,bietest an,bietet an,bieten an,bietet an,bieten an,bot an,botst an,bot an,boten an,botet an,boten an
-betreuen,cuidar; atender,haben,betreut,betreue,betreust,betreut,betreuen,betreut,betreuen,betreute,betreutest,betreute,betreuten,betreutet,betreuten
-enden,terminar,haben,geendet,ende,endest,endet,enden,endet,enden,endete,endetest,endete,endeten,endetet,endeten
-erziehen,educar; criar,haben,erzogen,erziehe,erziehst,erzieht,erziehen,erzieht,erziehen,erzog,erzogst,erzog,erzogen,erzogt,erzogen
+﻿infinitivo,traduccion_es,auxiliar,participio,pr_ich,pr_du,pr_er,pr_wir,pr_ihr,pr_sie,pt_ich,pt_du,pt_er,pt_wir,pt_ihr,pt_sie,separable,prefijo
+machen,hacer,haben,gemacht,mache,machst,macht,machen,macht,machen,machte,machtest,machte,machten,machtet,machten,no,
+gehen,ir,sein,gegangen,gehe,gehst,geht,gehen,geht,gehen,ging,gingst,ging,gingen,gingt,gingen,no,
+sehen,ver,haben,gesehen,sehe,siehst,sieht,sehen,seht,sehen,sah,sahst,sah,sahen,saht,sahen,no,
+haben,tener,haben,gehabt,habe,hast,hat,haben,habt,haben,hatte,hattest,hatte,hatten,hattet,hatten,no,
+kommen,venir,sein,gekommen,komme,kommst,kommt,kommen,kommt,kommen,kam,kamst,kam,kamen,kamt,kamen,no,
+essen,comer,haben,gegessen,esse,isst,isst,essen,esst,essen,aß,aßt,aß,aßen,aßt,aßen,no,
+trinken,beber,haben,getrunken,trinke,trinkst,trinkt,trinken,trinkt,trinken,trank,trankst,trank,tranken,trankt,tranken,no,
+sprechen,hablar,haben,gesprochen,spreche,sprichst,spricht,sprechen,sprecht,sprechen,sprach,sprachst,sprach,sprachen,spracht,sprachen,no,
+lesen,leer,haben,gelesen,lese,liest,liest,lesen,lest,lesen,las,last,las,lasen,last,lasen,no,
+schreiben,escribir,haben,geschrieben,schreibe,schreibst,schreibt,schreiben,schreibt,schreiben,schrieb,schriebst,schrieb,schrieben,schriebt,schrieben,no,
+kaufen,comprar,haben,gekauft,kaufe,kaufst,kauft,kaufen,kauft,kaufen,kaufte,kauftest,kaufte,kauften,kauftet,kauften,no,
+verkaufen,vender,haben,verkauft,verkaufe,verkaufst,verkauft,verkaufen,verkauft,verkaufen,verkaufte,verkauftest,verkaufte,verkauften,verkauftet,verkauften,no,
+spielen,jugar,haben,gespielt,spiele,spielst,spielt,spielen,spielt,spielen,spielte,spieltest,spielte,spielten,spieltet,spielten,no,
+arbeiten,trabajar,haben,gearbeitet,arbeite,arbeitest,arbeitet,arbeiten,arbeitet,arbeiten,arbeitete,arbeitetest,arbeitete,arbeiteten,arbeitetet,arbeiteten,no,
+lernen,aprender,haben,gelernt,lerne,lernst,lernt,lernen,lernt,lernen,lernte,lerntest,lernte,lernten,lerntet,lernten,no,
+wohnen,vivir,haben,gewohnt,wohne,wohnst,wohnt,wohnen,wohnt,wohnen,wohnte,wohntest,wohnte,wohnten,wohntet,wohnten,no,
+leben,vivir,haben,gelebt,lebe,lebst,lebt,leben,lebt,leben,lebte,lebtest,lebte,lebten,lebtet,lebten,no,
+lieben,amar,haben,geliebt,liebe,liebst,liebt,lieben,liebt,lieben,liebte,liebtest,liebte,liebten,liebtet,liebten,no,
+hören,escuchar,haben,gehört,höre,hörst,hört,hören,hört,hören,hörte,hörtest,hörte,hörten,hörtet,hörten,no,
+fahren,conducir,sein,gefahren,fahre,fährst,fährt,fahren,fahrt,fahren,fuhr,fuhrst,fuhr,fuhren,fuhrt,fuhren,no,
+laufen,correr,sein,gelaufen,laufe,läufst,läuft,laufen,lauft,laufen,lief,liefst,lief,liefen,lieft,liefen,no,
+fliegen,volar,sein,geflogen,fliege,fliegst,fliegt,fliegen,fliegt,fliegen,flog,flogst,flog,flogen,flogt,flogen,no,
+schwimmen,nadar,sein,geschwommen,schwimme,schwimmst,schwimmt,schwimmen,schwimmt,schwimmen,schwamm,schwammst,schwamm,schwammen,schwammt,schwammen,no,
+schlafen,dormir,haben,geschlafen,schlafe,schläfst,schläft,schlafen,schlaft,schlafen,schlief,schliefst,schlief,schliefen,schlieft,schliefen,no,
+aufstehen,levantarse,sein,aufgestanden,stehe auf,stehst auf,steht auf,stehen auf,steht auf,stehen auf,stand auf,standest auf,stand auf,standen auf,standet auf,standen auf,si,auf
+anrufen,llamar,haben,angerufen,rufe an,rufst an,ruft an,rufen an,ruft an,rufen an,rief an,riefst an,rief an,riefen an,rieft an,riefen an,si,an
+einkaufen,comprar,haben,eingekauft,kaufe ein,kaufst ein,kauft ein,kaufen ein,kauft ein,kaufen ein,kaufte ein,kauftest ein,kaufte ein,kauften ein,kauftet ein,kauften ein,si,ein
+mitkommen,acompañar,sein,mitgekommen,komme mit,kommst mit,kommt mit,kommen mit,kommt mit,kommen mit,kam mit,kamst mit,kam mit,kamen mit,kamt mit,kamen mit,si,mit
+denken,pensar,haben,gedacht,denke,denkst,denkt,denken,denkt,denken,dachte,dachtest,dachte,dachten,dachtet,dachten,no,
+wissen,saber,haben,gewusst,weiß,weißt,weiß,wissen,wisst,wissen,wusste,wusstest,wusste,wussten,wusstet,wussten,no,
+kennen,conocer,haben,gekannt,kenne,kennst,kennt,kennen,kennt,kennen,kannte,kanntest,kannte,kannten,kanntet,kannten,no,
+verstehen,entender,haben,verstanden,verstehe,verstehst,versteht,verstehen,versteht,verstehen,verstand,verstandest,verstand,verstanden,verstandet,verstanden,no,
+finden,encontrar,haben,gefunden,finde,findest,findet,finden,findet,finden,fand,fandest,fand,fanden,fandet,fanden,no,
+suchen,buscar,haben,gesucht,suche,suchst,sucht,suchen,sucht,suchen,suchte,suchtest,suchte,suchten,suchtet,suchten,no,
+bringen,traer,haben,gebracht,bringe,bringst,bringt,bringen,bringt,bringen,brachte,brachtest,brachte,brachten,brachtet,brachten,no,
+nehmen,tomar,haben,genommen,nehme,nimmst,nimmt,nehmen,nehmt,nehmen,nahm,nahmst,nahm,nahmen,nahmt,nahmen,no,
+geben,dar,haben,gegeben,gebe,gibst,gibt,geben,gebt,geben,gab,gabst,gab,gaben,gabt,gaben,no,
+bekommen,recibir,haben,bekommen,bekomme,bekommst,bekommt,bekommen,bekommt,bekommen,bekam,bekamst,bekam,bekamen,bekamt,bekamen,no,
+bleiben,quedarse,sein,geblieben,bleibe,bleibst,bleibt,bleiben,bleibt,bleiben,blieb,bliebst,blieb,blieben,bliebt,blieben,no,
+beginnen,empezar,haben,begonnen,beginne,beginnst,beginnt,beginnen,beginnt,beginnen,begann,begannst,begann,begannen,begannt,begannen,no,
+helfen,ayudar,haben,geholfen,helfe,hilfst,hilft,helfen,helft,helfen,half,halfst,half,halfen,halft,halfen,no,
+tragen,llevar,haben,getragen,trage,trägst,trägt,tragen,tragt,tragen,trug,trugst,trug,trugen,trugt,trugen,no,
+schließen,cerrar,haben,geschlossen,schließe,schließt,schließt,schließen,schließt,schließen,schloss,schlosst,schloss,schlossen,schlosst,schlossen,no,
+öffnen,abrir,haben,geöffnet,öffne,öffnest,öffnet,öffnen,öffnet,öffnen,öffnete,öffnetest,öffnete,öffneten,öffnetet,öffneten,no,
+anbieten,ofrecer,haben,angeboten,biete an,bietest an,bietet an,bieten an,bietet an,bieten an,bot an,botst an,bot an,boten an,botet an,boten an,si,an
+betreuen,cuidar,haben,betreut,betreue,betreust,betreut,betreuen,betreut,betreuen,betreute,betreutest,betreute,betreuten,betreutet,betreuten,no,
+enden,terminar,haben,geendet,ende,endest,endet,enden,endet,enden,endete,endetest,endete,endeten,endetet,endeten,no,
+erziehen,educar,haben,erzogen,erziehe,erziehst,erzieht,erziehen,erzieht,erziehen,erzog,erzogst,erzog,erzogen,erzogt,erzogen,no,
+ausziehen,mudarse,sein,ausgezogen,ziehe aus,ziehst aus,zieht aus,ziehen aus,zieht aus,ziehen aus,zog aus,zogst aus,zog aus,zogen aus,zogt aus,zogen aus,si,aus
+wiegen,pesar,haben,gewogen,wiege,wiegst,wiegt,wiegen,wiegt,wiegen,wog,wogst,wog,wogen,wogt,wogen,no,
+ziehen,mudarse,sein,gezogen,ziehe,ziehst,zieht,ziehen,zieht,ziehen,zog,zogst,zog,zogen,zogt,zogen,no,
+zusammenwohnen,vivir juntos,haben,zusammengewohnt,wohne zusammen,wohnst zusammen,wohnt zusammen,wohnen zusammen,wohnt zusammen,wohnen zusammen,wohnte zusammen,wohntest zusammen,wohnte zusammen,wohnten zusammen,wohntet zusammen,wohnten zusammen,si,zusammen
+ausfallen,ser cancelado,sein,ausgefallen,falle aus,fällst aus,fällt aus,fallen aus,fallt aus,fallen aus,fiel aus,fielst aus,fiel aus,fielen aus,fielt aus,fielen aus,si,aus
+hinfliegen,volar hacia,sein,hingeflogen,fliege hin,fliegst hin,fliegt hin,fliegen hin,fliegt hin,fliegen hin,flog hin,flogst hin,flog hin,flogen hin,flogt hin,flogen hin,si,hin
+kriegen,conseguir,haben,gekriegt,kriege,kriegst,kriegt,kriegen,kriegt,kriegen,kriegte,kriegtest,kriegte,kriegten,kriegtet,kriegten,no,
+zurückfliegen,volar de regreso,sein,zurückgeflogen,fliege zurück,fliegst zurück,fliegt zurück,fliegen zurück,fliegt zurück,fliegen zurück,flog zurück,flogst zurück,flog zurück,flogen zurück,flogt zurück,flogen zurück,si,zurück
+abbiegen,girar,sein,abgebogen,biege ab,biegst ab,biegt ab,biegen ab,biegt ab,biegen ab,bog ab,bogst ab,bog ab,bogen ab,bogt ab,bogen ab,si,ab
+akzeptieren,aceptar,haben,akzeptiert,akzeptiere,akzeptierst,akzeptiert,akzeptieren,akzeptiert,akzeptieren,akzeptierte,akzeptiertest,akzeptierte,akzeptierten,akzeptiertet,akzeptierten,no,
+benötigen,necesitar,haben,benötigt,benötige,benötigst,benötigt,benötigen,benötigt,benötigen,benötigte,benötigtest,benötigte,benötigten,benötigtet,benötigten,no,
+beantworten,responder,haben,beantwortet,beantworte,beantwortest,beantwortet,beantworten,beantwortet,beantworten,beantwortete,beantwortetest,beantwortete,beantworteten,beantwortetet,beantworteten,no,
+sorgen,proveer,haben,gesorgt,sorge,sorgst,sorgt,sorgen,sorgt,sorgen,sorgte,sorgtest,sorgte,sorgten,sorgtet,sorgten,no,
+sagen,decir,haben,gesagt,sage,sagst,sagt,sagen,sagt,sagen,sagte,sagtest,sagte,sagten,sagtet,sagten,no,
+fragen,preguntar,haben,gefragt,frage,fragst,fragt,fragen,fragt,fragen,fragte,fragtest,fragte,fragten,fragtet,fragten,no,
+antworten,responder,haben,geantwortet,antworte,antwortest,antwortet,antworten,antwortet,antworten,antwortete,antwortetest,antwortete,antworteten,antwortetet,antworteten,no,
+zeigen,mostrar,haben,gezeigt,zeige,zeigst,zeigt,zeigen,zeigt,zeigen,zeigte,zeigtest,zeigte,zeigten,zeigtet,zeigten,no,
+brauchen,necesitar,haben,gebraucht,brauche,brauchst,braucht,brauchen,braucht,brauchen,brauchte,brauchtest,brauchte,brauchten,brauchtet,brauchten,no,
+stehen,estar de pie,haben,gestanden,stehe,stehst,steht,stehen,steht,stehen,stand,standest,stand,standen,standet,standen,no,
+sitzen,estar sentado,haben,gesessen,sitze,sitzt,sitzt,sitzen,sitzt,sitzen,saß,saßt,saß,saßen,saßt,saßen,no,
+legen,poner,haben,gelegt,lege,legst,legt,legen,legt,legen,legte,legtest,legte,legten,legtet,legten,no,
+setzen,sentar,haben,gesetzt,setze,setzt,setzt,setzen,setzt,setzen,setzte,setztest,setzte,setzten,setztet,setzten,no,
+stellen,poner,haben,gestellt,stelle,stellst,stellt,stellen,stellt,stellen,stellte,stelltest,stellte,stellten,stelltet,stellten,no,
+warten,esperar,haben,gewartet,warte,wartest,wartet,warten,wartet,warten,wartete,wartetest,wartete,warteten,wartetet,warteten,no,
+gefallen,gustar,haben,gefallen,gefalle,gefällst,gefällt,gefallen,gefallt,gefallen,gefiel,gefielst,gefiel,gefielen,gefielt,gefielen,no,
+wählen,elegir,haben,gewählt,wähle,wählst,wählt,wählen,wählt,wählen,wählte,wähltest,wählte,wählten,wähltet,wählten,no,
+bezahlen,pagar,haben,bezahlt,bezahle,bezahlst,bezahlt,bezahlen,bezahlt,bezahlen,bezahlte,bezahltest,bezahlte,bezahlten,bezahltet,bezahlten,no,
+kosten,costar,haben,gekostet,koste,kostest,kostet,kosten,kostet,kosten,kostete,kostetest,kostete,kosteten,kostetet,kosteten,no,
+verdienen,ganar,haben,verdient,verdiene,verdienst,verdient,verdienen,verdient,verdienen,verdiente,verdientest,verdiente,verdienten,verdientet,verdienten,no,
+sparen,ahorrar,haben,gespart,spare,sparst,spart,sparen,spart,sparen,sparte,spartest,sparte,sparten,spartet,sparten,no,
+planen,planear,haben,geplant,plane,planst,plant,planen,plant,planen,plante,plantest,plante,planten,plantet,planten,no,
+reisen,viajar,sein,gereist,reise,reist,reist,reisen,reist,reisen,reiste,reistest,reiste,reisten,reistet,reisten,no,
+treffen,encontrarse,haben,getroffen,treffe,triffst,trifft,treffen,trefft,treffen,traf,trafst,traf,trafen,traft,trafen,no,
+abfahren,partir,sein,abgefahren,fahre ab,fährst ab,fährt ab,fahren ab,fahrt ab,fahren ab,fuhr ab,fuhrst ab,fuhr ab,fuhren ab,fuhrt ab,fuhren ab,si,ab
+aussteigen,bajarse,sein,ausgestiegen,steige aus,steigst aus,steigt aus,steigen aus,steigt aus,steigen aus,stieg aus,stiegst aus,stieg aus,stiegen aus,stiegt aus,stiegen aus,si,aus
+einsteigen,subirse,sein,eingestiegen,steige ein,steigst ein,steigt ein,steigen ein,steigt ein,steigen ein,stieg ein,stiegst ein,stieg ein,stiegen ein,stiegt ein,stiegen ein,si,ein
+glauben,creer,haben,geglaubt,glaube,glaubst,glaubt,glauben,glaubt,glauben,glaubte,glaubtest,glaubte,glaubten,glaubtet,glaubten,no,
+hinfahren,viajar hacia,sein,hingefahren,fahre hin,fährst hin,fährt hin,fahren hin,fahrt hin,fahren hin,fuhr hin,fuhrst hin,fuhr hin,fuhren hin,fuhrt hin,fuhren hin,si,hin
+vermuten,suponer,haben,vermutet,vermute,vermutest,vermutet,vermuten,vermutet,vermuten,vermutete,vermutetest,vermutete,vermuteten,vermutetet,vermuteten,no,
+zurückfahren,viajar de regreso,sein,zurückgefahren,fahre zurück,fährst zurück,fährt zurück,fahren zurück,fahrt zurück,fahren zurück,fuhr zurück,fuhrst zurück,fuhr zurück,fuhren zurück,fuhrt zurück,fuhren zurück,si,zurück
+abholen,recoger,haben,abgeholt,hole ab,holst ab,holt ab,holen ab,holt ab,holen ab,holte ab,holtest ab,holte ab,holten ab,holtet ab,holten ab,si,ab
+durchfahren,tener conexion directa,sein,durchgefahren,fahre durch,fährst durch,fährt durch,fahren durch,fahrt durch,fahren durch,fuhr durch,fuhrst durch,fuhr durch,fuhren durch,fuhrt durch,fuhren durch,si,durch
+entwerten,validar,haben,entwertet,entwerte,entwertest,entwertet,entwerten,entwertet,entwerten,entwertete,entwertetest,entwertete,entwerteten,entwertetet,entwerteten,no,
+halten,parar,haben,gehalten,halte,hältst,hält,halten,haltet,halten,hielt,hieltst,hielt,hielten,hieltet,hielten,no,
+wünschen,desear,haben,gewünscht,wünsche,wünschst,wünscht,wünschen,wünscht,wünschen,wünschte,wünschtest,wünschte,wünschten,wünschtet,wünschten,no,

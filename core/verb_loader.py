@@ -19,6 +19,7 @@ COLUMNAS_REQUERIDAS = (
     ["infinitivo", "traduccion_es", "auxiliar", "participio"]
     + [f"pr_{p}" for p in PRONOMBRES]
     + [f"pt_{p}" for p in PRONOMBRES]
+    + ["separable", "prefijo"]
 )
 
 
@@ -30,7 +31,7 @@ def cargar_verbos(ruta_csv):
     if not os.path.exists(ruta_csv):
         raise FileNotFoundError(f"No se encontró el CSV de verbos: {ruta_csv}")
 
-    with open(ruta_csv, encoding="utf-8") as f:
+    with open(ruta_csv, encoding="utf-8-sig") as f:
         lector = csv.DictReader(f)
         faltantes = [c for c in COLUMNAS_REQUERIDAS if c not in (lector.fieldnames or [])]
         if faltantes:
@@ -56,6 +57,8 @@ def _normalizar(fila, num_linea):
         "traduccion_es": fila["traduccion_es"].strip(),
         "auxiliar": auxiliar,
         "participio": fila["participio"].strip(),
+        "separable": fila["separable"].strip().lower() in ("si", "sí", "true", "1"),
+        "prefijo": fila["prefijo"].strip(),
         "id": infinitivo.lower(),
     }
     for p in PRONOMBRES:

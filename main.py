@@ -11,6 +11,7 @@ from core.session_setup import (
     elegir_categorias, filtrar_por_categoria, elegir_cantidad, filtrar_por_tipo,
 )
 from progress.tracker import cargar_progreso, guardar_progreso, registrar_resultado, peso_prioridad
+from core.mastery import ejecutar_dominio
 from quiz_modes import free_text, multiple_choice, article_quiz, conjugation, plural, declension
 import stats
 
@@ -33,9 +34,8 @@ def sesion_vocabulario(vocabulario, progreso):
     cantidad = elegir_cantidad(len(pool))
 
     palabras = elegir_palabras(pool, progreso, cantidad)
-    correctas = 0
 
-    for palabra in palabras:
+    def preguntar(palabra):
         direccion = random.choice(["es_de", "de_es"]) if direccion_sesion == "mixto" else direccion_sesion
         formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
 
@@ -45,9 +45,11 @@ def sesion_vocabulario(vocabulario, progreso):
             acerto = multiple_choice.preguntar(palabra, pool, direccion)
 
         registrar_resultado(progreso, palabra["id"], acerto)
-        correctas += acerto
+        return acerto
 
-    print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
+    total_preguntas, total_aciertos = ejecutar_dominio(palabras, lambda p: p["id"], preguntar)
+    print(f"Sesión terminada: {len(palabras)} palabras dominadas en {total_preguntas} preguntas "
+          f"({total_aciertos}/{total_preguntas} aciertos).\n")
 
 
 def sesion_articulos(vocabulario, progreso):
@@ -61,9 +63,8 @@ def sesion_articulos(vocabulario, progreso):
     formato_sesion = elegir_formato()
     cantidad = elegir_cantidad(len(sustantivos))
     palabras = elegir_palabras(sustantivos, progreso, cantidad)
-    correctas = 0
 
-    for palabra in palabras:
+    def preguntar(palabra):
         formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
         if formato == "libre":
             acerto = article_quiz.preguntar_libre(palabra, config.VALIDACION_ESTRICTA)
@@ -71,9 +72,11 @@ def sesion_articulos(vocabulario, progreso):
             acerto = article_quiz.preguntar_multiple(palabra)
 
         registrar_resultado(progreso, palabra["id"] + "|articulo", acerto)
-        correctas += acerto
+        return acerto
 
-    print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
+    total_preguntas, total_aciertos = ejecutar_dominio(palabras, lambda p: p["id"], preguntar)
+    print(f"Sesión terminada: {len(palabras)} palabras dominadas en {total_preguntas} preguntas "
+          f"({total_aciertos}/{total_preguntas} aciertos).\n")
 
 
 def sesion_conjugacion(verbos, progreso):
@@ -82,9 +85,8 @@ def sesion_conjugacion(verbos, progreso):
     cantidad = elegir_cantidad(len(verbos))
 
     verbos_sesion = elegir_palabras(verbos, progreso, cantidad)
-    correctas = 0
 
-    for verbo in verbos_sesion:
+    def preguntar(verbo):
         pronombre = random.choice(PRONOMBRES)
         tiempo = random.choice(tiempos)
         formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
@@ -95,9 +97,11 @@ def sesion_conjugacion(verbos, progreso):
             acerto = conjugation.preguntar_multiple(verbo, pronombre, tiempo, verbos)
 
         registrar_resultado(progreso, f"{verbo['id']}|{tiempo}|{pronombre}", acerto)
-        correctas += acerto
+        return acerto
 
-    print(f"Sesión terminada: {correctas}/{len(verbos_sesion)} correctas.\n")
+    total_preguntas, total_aciertos = ejecutar_dominio(verbos_sesion, lambda v: v["id"], preguntar)
+    print(f"Sesión terminada: {len(verbos_sesion)} verbos dominados en {total_preguntas} preguntas "
+          f"({total_aciertos}/{total_preguntas} aciertos).\n")
 
 
 def sesion_plurales(vocabulario, progreso):
@@ -111,9 +115,8 @@ def sesion_plurales(vocabulario, progreso):
     formato_sesion = elegir_formato()
     cantidad = elegir_cantidad(len(sustantivos))
     palabras = elegir_palabras(sustantivos, progreso, cantidad)
-    correctas = 0
 
-    for palabra in palabras:
+    def preguntar(palabra):
         formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
         if formato == "libre":
             acerto = plural.preguntar_libre(palabra, config.VALIDACION_ESTRICTA)
@@ -121,9 +124,11 @@ def sesion_plurales(vocabulario, progreso):
             acerto = plural.preguntar_multiple(palabra, sustantivos)
 
         registrar_resultado(progreso, palabra["id"] + "|plural", acerto)
-        correctas += acerto
+        return acerto
 
-    print(f"Sesión terminada: {correctas}/{len(palabras)} correctas.\n")
+    total_preguntas, total_aciertos = ejecutar_dominio(palabras, lambda p: p["id"], preguntar)
+    print(f"Sesión terminada: {len(palabras)} palabras dominadas en {total_preguntas} preguntas "
+          f"({total_aciertos}/{total_preguntas} aciertos).\n")
 
 
 def sesion_declinacion(vocabulario, progreso, disparadores):
@@ -143,9 +148,8 @@ def sesion_declinacion(vocabulario, progreso, disparadores):
     formato_sesion = elegir_formato()
     cantidad = elegir_cantidad(len(sustantivos))
     palabras = elegir_palabras(sustantivos, progreso, cantidad)
-    correctas = 0
 
-    for sustantivo in palabras:
+    def preguntar(sustantivo):
         disparador = random.choice(disparadores_filtrados)
         formato = random.choice(["libre", "multiple"]) if formato_sesion == "mixto" else formato_sesion
 
@@ -153,13 +157,15 @@ def sesion_declinacion(vocabulario, progreso, disparadores):
             acerto_caso, acerto_articulo = declension.preguntar_libre(disparador, sustantivo)
             registrar_resultado(progreso, f"{sustantivo['id']}|caso", acerto_caso)
             registrar_resultado(progreso, f"{sustantivo['id']}|declinacion|{disparador['caso']}", acerto_articulo)
-            correctas += 1 if (acerto_caso and acerto_articulo) else 0
+            return acerto_caso and acerto_articulo
         else:
             acerto = declension.preguntar_multiple(disparador, sustantivo)
             registrar_resultado(progreso, f"{sustantivo['id']}|declinacion|{disparador['caso']}", acerto)
-            correctas += acerto
+            return acerto
 
-    print(f"Sesión terminada: {correctas}/{cantidad} correctas.\n")
+    total_preguntas, total_aciertos = ejecutar_dominio(palabras, lambda p: p["id"], preguntar)
+    print(f"Sesión terminada: {len(palabras)} palabras dominadas en {total_preguntas} preguntas "
+          f"({total_aciertos}/{total_preguntas} aciertos).\n")
 
 
 def menu():

@@ -1,13 +1,13 @@
-palabra_alemana,articulo,traduccion_es,tipo,categoria,ejemplo_aleman,plural
+﻿palabra_alemana,articulo,traduccion_es,tipo,categoria,ejemplo_aleman,plural
 Haus,das,casa,sustantivo,hogar,Das Haus ist groß.,Häuser
 Tisch,der,mesa,sustantivo,hogar,Der Tisch ist neu.,Tische
 Tür,die,puerta,sustantivo,hogar,Die Tür ist offen.,Türen
 gehen,,ir,verbo,verbos,Ich gehe nach Hause.,
-schnell,,rápido,adjetivo,adjetivos,Er läuft schnell.,
+schnell,,rapido,adjetivo,adjetivos,Er läuft schnell.,
 Brot,das,pan,sustantivo,comida,Das Brot ist frisch.,Brote
 Käse,der,queso,sustantivo,comida,Der Käse ist lecker.,Käse
 Apfel,der,manzana,sustantivo,comida,Der Apfel ist rot.,Äpfel
-Banane,die,plátano,sustantivo,comida,Die Banane ist gelb.,Bananen
+Banane,die,platano,sustantivo,comida,Die Banane ist gelb.,Bananen
 Ei,das,huevo,sustantivo,comida,Das Ei ist frisch.,Eier
 Fleisch,das,carne,sustantivo,comida,Das Fleisch ist teuer.,Fleische
 Fisch,der,pescado,sustantivo,comida,Der Fisch schmeckt gut.,Fische
@@ -18,18 +18,18 @@ Zwiebel,die,cebolla,sustantivo,comida,Die Zwiebel riecht stark.,Zwiebeln
 Tomate,die,tomate,sustantivo,comida,Die Tomate ist reif.,Tomaten
 Reis,der,arroz,sustantivo,comida,Der Reis ist weich.,Reis
 Nudel,die,fideo,sustantivo,comida,Die Nudel ist lang.,Nudeln
-Zucker,der,azúcar,sustantivo,comida,Der Zucker ist süß.,Zucker
+Zucker,der,azucar,sustantivo,comida,Der Zucker ist süß.,Zucker
 Salz,das,sal,sustantivo,comida,Das Salz ist wichtig.,Salze
 Pfeffer,der,pimienta,sustantivo,comida,Der Pfeffer ist scharf.,Pfeffer
 Butter,die,mantequilla,sustantivo,comida,Die Butter ist weich.,Butter
 Milch,die,leche,sustantivo,comida,Die Milch ist kalt.,Milche
-Kaffee,der,café,sustantivo,comida,Der Kaffee ist stark.,Kaffees
-Tee,der,té,sustantivo,comida,Der Tee ist warm.,Tees
+Kaffee,der,cafe,sustantivo,comida,Der Kaffee ist stark.,Kaffees
+Tee,der,te,sustantivo,comida,Der Tee ist warm.,Tees
 Wasser,das,agua,sustantivo,comida,Das Wasser ist klar.,Wässer
 Kuchen,der,pastel,sustantivo,comida,Der Kuchen ist süß.,Kuchen
 Torte,die,tarta,sustantivo,comida,Die Torte ist lecker.,Torten
 Schokolade,die,chocolate,sustantivo,comida,Die Schokolade ist dunkel.,Schokoladen
-Zitrone,die,limón,sustantivo,comida,Die Zitrone ist sauer.,Zitronen
+Zitrone,die,limon,sustantivo,comida,Die Zitrone ist sauer.,Zitronen
 Orange,die,naranja,sustantivo,comida,Die Orange ist saftig.,Orangen
 Traube,die,uva,sustantivo,comida,Die Traube ist süß.,Trauben
 Karotte,die,zanahoria,sustantivo,comida,Die Karotte ist orange.,Karotten
@@ -43,14 +43,14 @@ Decke,die,techo,sustantivo,hogar,Die Decke ist hoch.,Decken
 Küche,die,cocina,sustantivo,hogar,Die Küche ist klein.,Küchen
 Bad,das,baño,sustantivo,hogar,Das Bad ist modern.,Bäder
 Schrank,der,armario,sustantivo,hogar,Der Schrank ist voll.,Schränke
-Lampe,die,lámpara,sustantivo,hogar,Die Lampe ist hell.,Lampen
+Lampe,die,lampara,sustantivo,hogar,Die Lampe ist hell.,Lampen
 Spiegel,der,espejo,sustantivo,hogar,Der Spiegel ist groß.,Spiegel
-Sofa,das,sofá,sustantivo,hogar,Das Sofa ist bequem.,Sofas
+Sofa,das,sofa,sustantivo,hogar,Das Sofa ist bequem.,Sofas
 Regal,das,estante,sustantivo,hogar,Das Regal ist voll.,Regale
 Teppich,der,alfombra,sustantivo,hogar,Der Teppich ist weich.,Teppiche
-Garten,der,jardín,sustantivo,hogar,Der Garten ist grün.,Gärten
-Balkon,der,balcón,sustantivo,hogar,Der Balkon ist klein.,Balkone
-Keller,der,sótano,sustantivo,hogar,Der Keller ist dunkel.,Keller
+Garten,der,jardin,sustantivo,hogar,Der Garten ist grün.,Gärten
+Balkon,der,balcon,sustantivo,hogar,Der Balkon ist klein.,Balkone
+Keller,der,sotano,sustantivo,hogar,Der Keller ist dunkel.,Keller
 Dach,das,tejado,sustantivo,hogar,Das Dach ist rot.,Dächer
 Treppe,die,escalera,sustantivo,hogar,Die Treppe ist steil.,Treppen
 Schlüssel,der,llave,sustantivo,hogar,Der Schlüssel ist verloren.,Schlüssel
@@ -63,17 +63,17 @@ Wohnzimmer,das,sala,sustantivo,hogar,Das Wohnzimmer ist gemütlich.,Wohnzimmer
 Schlafzimmer,das,dormitorio,sustantivo,hogar,Das Schlafzimmer ist ruhig.,Schlafzimmer
 Esszimmer,das,comedor,sustantivo,hogar,Das Esszimmer ist hell.,Esszimmer
 Vorhang,der,cortina,sustantivo,hogar,Der Vorhang ist blau.,Vorhänge
-Kissen,das,cojín,sustantivo,hogar,Das Kissen ist weich.,Kissen
+Kissen,das,cojin,sustantivo,hogar,Das Kissen ist weich.,Kissen
 Arbeit,die,trabajo,sustantivo,trabajo,Die Arbeit ist schwer.,Arbeiten
 Büro,das,oficina,sustantivo,trabajo,Das Büro ist modern.,Büros
 Chef,der,jefe,sustantivo,trabajo,Der Chef ist streng.,Chefs
 Kollege,der,colega,sustantivo,trabajo,Der Kollege ist nett.,Kollegen
-Kollegin,die,colega (f),sustantivo,trabajo,Die Kollegin ist freundlich.,Kolleginnen
+Kollegin,die,colega,sustantivo,trabajo,Die Kollegin ist freundlich.,Kolleginnen
 Computer,der,computadora,sustantivo,trabajo,Der Computer ist neu.,Computer
 Schreibtisch,der,escritorio,sustantivo,trabajo,Der Schreibtisch ist groß.,Schreibtische
-Telefon,das,teléfono,sustantivo,trabajo,Das Telefon klingelt.,Telefone
-E-Mail,die,correo electrónico,sustantivo,trabajo,Die E-Mail ist wichtig.,E-Mails
-Besprechung,die,reunión,sustantivo,trabajo,Die Besprechung ist lang.,Besprechungen
+Telefon,das,telefono,sustantivo,trabajo,Das Telefon klingelt.,Telefone
+E-Mail,die,correo electronico,sustantivo,trabajo,Die E-Mail ist wichtig.,E-Mails
+Besprechung,die,reunion,sustantivo,trabajo,Die Besprechung ist lang.,Besprechungen
 Termin,der,cita,sustantivo,trabajo,Der Termin ist morgen.,Termine
 Bericht,der,informe,sustantivo,trabajo,Der Bericht ist fertig.,Berichte
 Projekt,das,proyecto,sustantivo,trabajo,Das Projekt ist interessant.,Projekte
@@ -95,11 +95,11 @@ Pause,die,descanso,sustantivo,trabajo,Die Pause ist kurz.,Pausen
 Bewerbung,die,solicitud,sustantivo,trabajo,Die Bewerbung ist erfolgreich.,Bewerbungen
 Interview,das,entrevista,sustantivo,trabajo,Das Interview ist morgen.,Interviews
 Zug,der,tren,sustantivo,viajes,Der Zug kommt pünktlich.,Züge
-Bus,der,autobús,sustantivo,viajes,Der Bus ist voll.,Busse
+Bus,der,autobus,sustantivo,viajes,Der Bus ist voll.,Busse
 Auto,das,auto,sustantivo,viajes,Das Auto ist schnell.,Autos
-Flugzeug,das,avión,sustantivo,viajes,Das Flugzeug fliegt hoch.,Flugzeuge
+Flugzeug,das,avion,sustantivo,viajes,Das Flugzeug fliegt hoch.,Flugzeuge
 Flughafen,der,aeropuerto,sustantivo,viajes,Der Flughafen ist groß.,Flughäfen
-Bahnhof,der,estación de tren,sustantivo,viajes,Der Bahnhof ist zentral.,Bahnhöfe
+Bahnhof,der,estacion de tren,sustantivo,viajes,Der Bahnhof ist zentral.,Bahnhöfe
 Fahrkarte,die,boleto,sustantivo,viajes,Die Fahrkarte ist teuer.,Fahrkarten
 Koffer,der,maleta,sustantivo,viajes,Der Koffer ist schwer.,Koffer
 Reisepass,der,pasaporte,sustantivo,viajes,Der Reisepass ist gültig.,Reisepässe
@@ -112,17 +112,17 @@ Schiff,das,barco,sustantivo,viajes,Das Schiff fährt langsam.,Schiffe
 Ticket,das,boleto,sustantivo,viajes,Das Ticket ist günstig.,Tickets
 Gepäck,das,equipaje,sustantivo,viajes,Das Gepäck ist schwer.,Gepäck
 Reise,die,viaje,sustantivo,viajes,Die Reise ist lang.,Reisen
-Ausflug,der,excursión,sustantivo,viajes,Der Ausflug war schön.,Ausflüge
+Ausflug,der,excursion,sustantivo,viajes,Der Ausflug war schön.,Ausflüge
 Ziel,das,destino,sustantivo,viajes,Das Ziel ist nah.,Ziele
 Abfahrt,die,salida,sustantivo,viajes,Die Abfahrt ist um acht.,Abfahrten
 Ankunft,die,llegada,sustantivo,viajes,Die Ankunft ist verspätet.,Ankünfte
 Verspätung,die,retraso,sustantivo,viajes,Die Verspätung ist ärgerlich.,Verspätungen
 Grenze,die,frontera,sustantivo,viajes,Die Grenze ist nah.,Grenzen
-Landkarte,die,mapa de país,sustantivo,viajes,Die Landkarte ist alt.,Landkarten
+Landkarte,die,mapa de pais,sustantivo,viajes,Die Landkarte ist alt.,Landkarten
 Fahrer,der,conductor,sustantivo,viajes,Der Fahrer ist müde.,Fahrer
 Passagier,der,pasajero,sustantivo,viajes,Der Passagier schläft.,Passagiere
 Sitzplatz,der,asiento,sustantivo,viajes,Der Sitzplatz ist bequem.,Sitzplätze
-Ausweis,der,identificación,sustantivo,viajes,Der Ausweis ist neu.,Ausweise
+Ausweis,der,identificacion,sustantivo,viajes,Der Ausweis ist neu.,Ausweise
 Urlaubsort,der,destino de vacaciones,sustantivo,viajes,Der Urlaubsort ist schön.,Urlaubsorte
 Vater,der,padre,sustantivo,familia,Der Vater ist müde.,Väter
 Mutter,die,madre,sustantivo,familia,Die Mutter kocht.,Mütter
@@ -132,14 +132,14 @@ Bruder,der,hermano,sustantivo,familia,Der Bruder ist groß.,Brüder
 Schwester,die,hermana,sustantivo,familia,Die Schwester singt.,Schwestern
 Großvater,der,abuelo,sustantivo,familia,Der Großvater erzählt Geschichten.,Großväter
 Großmutter,die,abuela,sustantivo,familia,Die Großmutter backt Kuchen.,Großmütter
-Onkel,der,tío,sustantivo,familia,Der Onkel wohnt weit weg.,Onkel
-Tante,die,tía,sustantivo,familia,Die Tante besucht uns.,Tanten
+Onkel,der,tio,sustantivo,familia,Der Onkel wohnt weit weg.,Onkel
+Tante,die,tia,sustantivo,familia,Die Tante besucht uns.,Tanten
 Cousin,der,primo,sustantivo,familia,Der Cousin ist nett.,Cousins
 Cousine,die,prima,sustantivo,familia,Die Cousine lacht viel.,Cousinen
 Ehemann,der,esposo,sustantivo,familia,Der Ehemann arbeitet viel.,Ehemänner
 Ehefrau,die,esposa,sustantivo,familia,Die Ehefrau ist klug.,Ehefrauen
 Kind,das,niño/a,sustantivo,familia,Das Kind spielt draußen.,Kinder
-Baby,das,bebé,sustantivo,familia,Das Baby schläft.,Babys
+Baby,das,bebe,sustantivo,familia,Das Baby schläft.,Babys
 Freund,der,amigo,sustantivo,familia,Der Freund hilft mir.,Freunde
 Freundin,die,amiga,sustantivo,familia,Die Freundin ruft an.,Freundinnen
 Nachbar,der,vecino,sustantivo,familia,Der Nachbar grüßt freundlich.,Nachbarn
@@ -171,35 +171,35 @@ Bauch,der,vientre,sustantivo,cuerpo,Der Bauch ist voll.,Bäuche
 Rücken,der,espalda,sustantivo,cuerpo,Der Rücken tut weh.,Rücken
 Schulter,die,hombro,sustantivo,cuerpo,Die Schulter ist steif.,Schultern
 Knie,das,rodilla,sustantivo,cuerpo,Das Knie tut weh.,Knie
-Herz,das,corazón,sustantivo,cuerpo,Das Herz schlägt schnell.,Herzen
+Herz,das,corazon,sustantivo,cuerpo,Das Herz schlägt schnell.,Herzen
 Haut,die,piel,sustantivo,cuerpo,Die Haut ist trocken.,Häute
 Gesicht,das,cara,sustantivo,cuerpo,Das Gesicht ist rund.,Gesichter
 Lippe,die,labio,sustantivo,cuerpo,Die Lippe ist rot.,Lippen
 Zunge,die,lengua,sustantivo,cuerpo,Die Zunge schmeckt süß.,Zungen
-Kinn,das,mentón,sustantivo,cuerpo,Das Kinn ist spitz.,Kinne
+Kinn,das,menton,sustantivo,cuerpo,Das Kinn ist spitz.,Kinne
 Stirn,die,frente,sustantivo,cuerpo,Die Stirn ist heiß.,Stirnen
 Wange,die,mejilla,sustantivo,cuerpo,Die Wange ist rosa.,Wangen
 Ellbogen,der,codo,sustantivo,cuerpo,Der Ellbogen tut weh.,Ellbogen
 Handgelenk,das,muñeca,sustantivo,cuerpo,Das Handgelenk ist geschwollen.,Handgelenke
 Zehe,die,dedo del pie,sustantivo,cuerpo,Die Zehe ist kalt.,Zehen
-Muskel,der,músculo,sustantivo,cuerpo,Der Muskel ist stark.,Muskeln
+Muskel,der,musculo,sustantivo,cuerpo,Der Muskel ist stark.,Muskeln
 Knochen,der,hueso,sustantivo,cuerpo,Der Knochen ist gebrochen.,Knochen
 Hemd,das,camisa,sustantivo,ropa,Das Hemd ist weiß.,Hemden
-Hose,die,pantalón,sustantivo,ropa,Die Hose ist blau.,Hosen
+Hose,die,pantalon,sustantivo,ropa,Die Hose ist blau.,Hosen
 Rock,der,falda,sustantivo,ropa,Der Rock ist kurz.,Röcke
 Kleid,das,vestido,sustantivo,ropa,Das Kleid ist schön.,Kleider
 Jacke,die,chaqueta,sustantivo,ropa,Die Jacke ist warm.,Jacken
 Mantel,der,abrigo,sustantivo,ropa,Der Mantel ist lang.,Mäntel
 Schuh,der,zapato,sustantivo,ropa,Der Schuh ist neu.,Schuhe
-Socke,die,calcetín,sustantivo,ropa,Die Socke ist bunt.,Socken
+Socke,die,calcetin,sustantivo,ropa,Die Socke ist bunt.,Socken
 Hut,der,sombrero,sustantivo,ropa,Der Hut ist groß.,Hüte
 Mütze,die,gorro,sustantivo,ropa,Die Mütze ist warm.,Mützen
 Handschuh,der,guante,sustantivo,ropa,Der Handschuh ist dünn.,Handschuhe
 Schal,der,bufanda,sustantivo,ropa,Der Schal ist weich.,Schals
-Gürtel,der,cinturón,sustantivo,ropa,Der Gürtel ist braun.,Gürtel
+Gürtel,der,cinturon,sustantivo,ropa,Der Gürtel ist braun.,Gürtel
 Anzug,der,traje,sustantivo,ropa,Der Anzug ist elegant.,Anzüge
 Bluse,die,blusa,sustantivo,ropa,Die Bluse ist hell.,Blusen
-Pullover,der,suéter,sustantivo,ropa,Der Pullover ist dick.,Pullover
+Pullover,der,sueter,sustantivo,ropa,Der Pullover ist dick.,Pullover
 T-Shirt,das,camiseta,sustantivo,ropa,Das T-Shirt ist bequem.,T-Shirts
 Krawatte,die,corbata,sustantivo,ropa,Die Krawatte ist rot.,Krawatten
 Unterhose,die,ropa interior,sustantivo,ropa,Die Unterhose ist sauber.,Unterhosen
@@ -222,11 +222,11 @@ Wolke,die,nube,sustantivo,naturaleza,Die Wolke ist grau.,Wolken
 Regen,der,lluvia,sustantivo,naturaleza,Der Regen fällt.,Regen
 Schnee,der,nieve,sustantivo,naturaleza,Der Schnee ist weiß.,Schnee
 Wind,der,viento,sustantivo,naturaleza,Der Wind ist stark.,Winde
-Baum,der,árbol,sustantivo,naturaleza,Der Baum ist hoch.,Bäume
+Baum,der,arbol,sustantivo,naturaleza,Der Baum ist hoch.,Bäume
 Blume,die,flor,sustantivo,naturaleza,Die Blume blüht.,Blumen
 Wald,der,bosque,sustantivo,naturaleza,Der Wald ist grün.,Wälder
 Berg,der,montaña,sustantivo,naturaleza,Der Berg ist hoch.,Berge
-Fluss,der,río,sustantivo,naturaleza,Der Fluss fließt.,Flüsse
+Fluss,der,rio,sustantivo,naturaleza,Der Fluss fließt.,Flüsse
 See,der,lago,sustantivo,naturaleza,Der See ist ruhig.,Seen
 Meer,das,mar,sustantivo,naturaleza,Das Meer ist tief.,Meere
 Strand,der,playa,sustantivo,naturaleza,Der Strand ist sandig.,Strände
@@ -235,11 +235,11 @@ Feld,das,campo,sustantivo,naturaleza,Das Feld ist groß.,Felder
 Gras,das,pasto,sustantivo,naturaleza,Das Gras ist grün.,Gräser
 Blatt,das,hoja,sustantivo,naturaleza,Das Blatt fällt.,Blätter
 Ast,der,rama,sustantivo,naturaleza,Der Ast ist trocken.,Äste
-Wurzel,die,raíz,sustantivo,naturaleza,Die Wurzel ist tief.,Wurzeln
+Wurzel,die,raiz,sustantivo,naturaleza,Die Wurzel ist tief.,Wurzeln
 Gewitter,das,tormenta,sustantivo,naturaleza,Das Gewitter ist laut.,Gewitter
 Nebel,der,niebla,sustantivo,naturaleza,Der Nebel ist dicht.,Nebel
 Hitze,die,calor,sustantivo,naturaleza,Die Hitze ist stark.,Hitze
-Kälte,die,frío,sustantivo,naturaleza,Die Kälte ist stark.,Kälte
+Kälte,die,frio,sustantivo,naturaleza,Die Kälte ist stark.,Kälte
 Eis,das,hielo,sustantivo,naturaleza,Das Eis ist glatt.,Eis
 Blitz,der,rayo,sustantivo,naturaleza,Der Blitz ist hell.,Blitze
 Donner,der,trueno,sustantivo,naturaleza,Der Donner ist laut.,Donner
@@ -257,7 +257,7 @@ Museum,das,museo,sustantivo,ciudad,Das Museum ist interessant.,Museen
 Bibliothek,die,biblioteca,sustantivo,ciudad,Die Bibliothek ist ruhig.,Bibliotheken
 Rathaus,das,ayuntamiento,sustantivo,ciudad,Das Rathaus ist alt.,Rathäuser
 Restaurant,das,restaurante,sustantivo,ciudad,Das Restaurant ist voll.,Restaurants
-Café,das,café,sustantivo,ciudad,Das Café ist gemütlich.,Cafés
+Café,das,cafe,sustantivo,ciudad,Das Café ist gemütlich.,Cafés
 Kino,das,cine,sustantivo,ciudad,Das Kino ist neu.,Kinos
 Theater,das,teatro,sustantivo,ciudad,Das Theater ist groß.,Theater
 Brücke,die,puente,sustantivo,ciudad,Die Brücke ist lang.,Brücken
@@ -267,44 +267,44 @@ Gebäude,das,edificio,sustantivo,ciudad,Das Gebäude ist modern.,Gebäude
 Universität,die,universidad,sustantivo,ciudad,Die Universität ist groß.,Universitäten
 Apotheke,die,farmacia,sustantivo,ciudad,Die Apotheke ist offen.,Apotheken
 Bank,die,banco,sustantivo,ciudad,Die Bank ist geschlossen.,Banken
-Polizei,die,policía,sustantivo,ciudad,Die Polizei kommt.,Polizei
+Polizei,die,policia,sustantivo,ciudad,Die Polizei kommt.,Polizei
 Feuerwehr,die,bomberos,sustantivo,ciudad,Die Feuerwehr hilft schnell.,Feuerwehren
-Zoo,der,zoológico,sustantivo,ciudad,Der Zoo ist beliebt.,Zoos
+Zoo,der,zoologico,sustantivo,ciudad,Der Zoo ist beliebt.,Zoos
 Stadion,das,estadio,sustantivo,ciudad,Das Stadion ist voll.,Stadien
 Friedhof,der,cementerio,sustantivo,ciudad,Der Friedhof ist ruhig.,Friedhöfe
-Fabrik,die,fábrica,sustantivo,ciudad,Die Fabrik ist laut.,Fabriken
+Fabrik,die,fabrica,sustantivo,ciudad,Die Fabrik ist laut.,Fabriken
 Vorort,der,suburbio,sustantivo,ciudad,Der Vorort ist ruhig.,Vororte
 Schüler,der,estudiante,sustantivo,escuela,Der Schüler lernt fleißig.,Schüler
-Schülerin,die,estudiante (f),sustantivo,escuela,Die Schülerin liest viel.,Schülerinnen
+Schülerin,die,estudiante,sustantivo,escuela,Die Schülerin liest viel.,Schülerinnen
 Lehrer,der,maestro,sustantivo,escuela,Der Lehrer erklärt gut.,Lehrer
 Lehrerin,die,maestra,sustantivo,escuela,Die Lehrerin ist geduldig.,Lehrerinnen
 Klasse,die,clase,sustantivo,escuela,Die Klasse ist groß.,Klassen
 Buch,das,libro,sustantivo,escuela,Das Buch ist interessant.,Bücher
 Heft,das,cuaderno,sustantivo,escuela,Das Heft ist voll.,Hefte
-Stift,der,lápiz,sustantivo,escuela,Der Stift ist rot.,Stifte
-Tafel,die,pizarrón,sustantivo,escuela,Die Tafel ist sauber.,Tafeln
+Stift,der,lapiz,sustantivo,escuela,Der Stift ist rot.,Stifte
+Tafel,die,pizarron,sustantivo,escuela,Die Tafel ist sauber.,Tafeln
 Prüfung,die,examen,sustantivo,escuela,Die Prüfung ist schwer.,Prüfungen
-Note,die,calificación,sustantivo,escuela,Die Note ist gut.,Noten
+Note,die,calificacion,sustantivo,escuela,Die Note ist gut.,Noten
 Hausaufgabe,die,tarea,sustantivo,escuela,Die Hausaufgabe ist fertig.,Hausaufgaben
 Stundenplan,der,horario,sustantivo,escuela,Der Stundenplan ist voll.,Stundenpläne
 Fach,das,materia,sustantivo,escuela,Das Fach ist schwierig.,Fächer
-Mathematik,die,matemáticas,sustantivo,escuela,Die Mathematik ist schwer.,Mathematik
+Mathematik,die,matematicas,sustantivo,escuela,Die Mathematik ist schwer.,Mathematik
 Sprache,die,idioma,sustantivo,escuela,Die Sprache ist schön.,Sprachen
 Wörterbuch,das,diccionario,sustantivo,escuela,Das Wörterbuch ist dick.,Wörterbücher
 Rucksack,der,mochila,sustantivo,escuela,Der Rucksack ist schwer.,Rucksäcke
-Bleistift,der,lápiz,sustantivo,escuela,Der Bleistift ist spitz.,Bleistifte
+Bleistift,der,lapiz,sustantivo,escuela,Der Bleistift ist spitz.,Bleistifte
 Radiergummi,der,borrador,sustantivo,escuela,Der Radiergummi ist klein.,Radiergummis
-Klassenzimmer,das,salón de clases,sustantivo,escuela,Das Klassenzimmer ist hell.,Klassenzimmer
+Klassenzimmer,das,salon de clases,sustantivo,escuela,Das Klassenzimmer ist hell.,Klassenzimmer
 Semester,das,semestre,sustantivo,escuela,Das Semester beginnt bald.,Semester
 Zeugnis,das,boleta de calificaciones,sustantivo,escuela,Das Zeugnis ist gut.,Zeugnisse
 Vorlesung,die,clase magistral,sustantivo,escuela,Die Vorlesung ist lang.,Vorlesungen
 Student,der,estudiante universitario,sustantivo,escuela,Der Student lernt viel.,Studenten
 Studentin,die,estudiante universitaria,sustantivo,escuela,Die Studentin schreibt.,Studentinnen
-Abschluss,der,título,sustantivo,escuela,Der Abschluss ist wichtig.,Abschlüsse
+Abschluss,der,titulo,sustantivo,escuela,Der Abschluss ist wichtig.,Abschlüsse
 Stipendium,das,beca,sustantivo,escuela,Das Stipendium hilft sehr.,Stipendien
 Bibliothekar,der,bibliotecario,sustantivo,escuela,Der Bibliothekar hilft gern.,Bibliothekare
 Lehrplan,der,plan de estudios,sustantivo,escuela,Der Lehrplan ist neu.,Lehrpläne
-Freude,die,alegría,sustantivo,emociones,Die Freude ist groß.,Freuden
+Freude,die,alegria,sustantivo,emociones,Die Freude ist groß.,Freuden
 Angst,die,miedo,sustantivo,emociones,Die Angst ist stark.,Ängste
 Wut,die,furia,sustantivo,emociones,Die Wut ist groß.,Wut
 Trauer,die,tristeza,sustantivo,emociones,Die Trauer ist tief.,Trauer
@@ -315,15 +315,15 @@ Eifersucht,die,celos,sustantivo,emociones,Die Eifersucht ist unangenehm.,Eifersu
 Scham,die,vergüenza,sustantivo,emociones,Die Scham ist groß.,Scham
 Stolz,der,orgullo,sustantivo,emociones,Der Stolz ist berechtigt.,Stolz
 Langeweile,die,aburrimiento,sustantivo,emociones,Die Langeweile ist schlimm.,Langeweile
-Verwirrung,die,confusión,sustantivo,emociones,Die Verwirrung ist groß.,Verwirrungen
+Verwirrung,die,confusion,sustantivo,emociones,Die Verwirrung ist groß.,Verwirrungen
 Erleichterung,die,alivio,sustantivo,emociones,Die Erleichterung ist spürbar.,Erleichterungen
 Nervosität,die,nerviosismo,sustantivo,emociones,Die Nervosität ist spürbar.,Nervosität
-Zufriedenheit,die,satisfacción,sustantivo,emociones,Die Zufriedenheit ist echt.,Zufriedenheit
+Zufriedenheit,die,satisfaccion,sustantivo,emociones,Die Zufriedenheit ist echt.,Zufriedenheit
 Einsamkeit,die,soledad,sustantivo,emociones,Die Einsamkeit ist schwer.,Einsamkeit
-Mut,der,valentía,sustantivo,emociones,Der Mut ist wichtig.,Mut
+Mut,der,valentia,sustantivo,emociones,Der Mut ist wichtig.,Mut
 Dankbarkeit,die,gratitud,sustantivo,emociones,Die Dankbarkeit ist echt.,Dankbarkeit
 Neugier,die,curiosidad,sustantivo,emociones,Die Neugier ist groß.,Neugier
-Verzweiflung,die,desesperación,sustantivo,emociones,Die Verzweiflung ist groß.,Verzweiflung
+Verzweiflung,die,desesperacion,sustantivo,emociones,Die Verzweiflung ist groß.,Verzweiflung
 glücklich,,feliz,adjetivo,emociones,Sie ist glücklich.,
 traurig,,triste,adjetivo,emociones,Er ist traurig.,
 wütend,,enojado,adjetivo,emociones,Sie ist wütend.,
@@ -338,33 +338,33 @@ Handy,das,celular,sustantivo,tecnologia,Das Handy klingelt.,Handys
 Laptop,der,laptop,sustantivo,tecnologia,Der Laptop ist schnell.,Laptops
 Bildschirm,der,pantalla,sustantivo,tecnologia,Der Bildschirm ist groß.,Bildschirme
 Tastatur,die,teclado,sustantivo,tecnologia,Die Tastatur ist neu.,Tastaturen
-Maus,die,ratón,sustantivo,tecnologia,Die Maus funktioniert nicht.,Mäuse
+Maus,die,raton,sustantivo,tecnologia,Die Maus funktioniert nicht.,Mäuse
 Internet,das,internet,sustantivo,tecnologia,Das Internet ist langsam.,Internet
 Website,die,sitio web,sustantivo,tecnologia,Die Website ist nützlich.,Websites
 Passwort,das,contraseña,sustantivo,tecnologia,Das Passwort ist sicher.,Passwörter
 Datei,die,archivo,sustantivo,tecnologia,Die Datei ist groß.,Dateien
 Programm,das,programa,sustantivo,tecnologia,Das Programm läuft gut.,Programme
-Anwendung,die,aplicación,sustantivo,tecnologia,Die Anwendung ist praktisch.,Anwendungen
-Kamera,die,cámara,sustantivo,tecnologia,Die Kamera ist teuer.,Kameras
-Kopfhörer,der,audífonos,sustantivo,tecnologia,Der Kopfhörer ist bequem.,Kopfhörer
+Anwendung,die,aplicacion,sustantivo,tecnologia,Die Anwendung ist praktisch.,Anwendungen
+Kamera,die,camara,sustantivo,tecnologia,Die Kamera ist teuer.,Kameras
+Kopfhörer,der,audifonos,sustantivo,tecnologia,Der Kopfhörer ist bequem.,Kopfhörer
 Ladegerät,das,cargador,sustantivo,tecnologia,Das Ladegerät ist kaputt.,Ladegeräte
-Batterie,die,batería,sustantivo,tecnologia,Die Batterie ist leer.,Batterien
+Batterie,die,bateria,sustantivo,tecnologia,Die Batterie ist leer.,Batterien
 Software,die,software,sustantivo,tecnologia,Die Software ist aktuell.,Software
 Netzwerk,das,red,sustantivo,tecnologia,Das Netzwerk ist stabil.,Netzwerke
 Server,der,servidor,sustantivo,tecnologia,Der Server ist offline.,Server
 Datenbank,die,base de datos,sustantivo,tecnologia,Die Datenbank ist groß.,Datenbanken
-Scanner,der,escáner,sustantivo,tecnologia,Der Scanner ist langsam.,Scanner
+Scanner,der,escaner,sustantivo,tecnologia,Der Scanner ist langsam.,Scanner
 Kabel,das,cable,sustantivo,tecnologia,Das Kabel ist lang.,Kabel
 Stecker,der,enchufe,sustantivo,tecnologia,Der Stecker passt nicht.,Stecker
-App,die,aplicación móvil,sustantivo,tecnologia,Die App ist beliebt.,Apps
-Update,das,actualización,sustantivo,tecnologia,Das Update ist wichtig.,Updates
+App,die,aplicacion movil,sustantivo,tecnologia,Die App ist beliebt.,Apps
+Update,das,actualizacion,sustantivo,tecnologia,Das Update ist wichtig.,Updates
 Virus,der,virus,sustantivo,tecnologia,Der Virus ist gefährlich.,Viren
 Speicher,der,memoria,sustantivo,tecnologia,Der Speicher ist voll.,Speicher
 Chip,der,chip,sustantivo,tecnologia,Der Chip ist klein.,Chips
 Roboter,der,robot,sustantivo,tecnologia,Der Roboter arbeitet schnell.,Roboter
 Monitor,der,monitor,sustantivo,tecnologia,Der Monitor ist groß.,Monitore
 Drohne,die,dron,sustantivo,tecnologia,Die Drohne fliegt hoch.,Drohnen
-alleinerziehend,,que cría solo/a (madre/padre soltero),adjetivo,cuidado_infantil,Sie ist alleinerziehend.,
+alleinerziehend,,que cria solo/a,adjetivo,cuidado_infantil,Sie ist alleinerziehend.,
 Alleinerziehende,der,padre soltero,sustantivo,cuidado_infantil,Der Alleinerziehende kümmert sich um sein Kind.,Alleinerziehenden
 Alleinerziehende,die,madre soltera,sustantivo,cuidado_infantil,Die Alleinerziehende kümmert sich um ihr Kind.,Alleinerziehenden
 Alles in Ordnung?,,¿Todo bien?,expresion,cuidado_infantil,Alles in Ordnung?,
@@ -372,16 +372,102 @@ Angebot,das,oferta,sustantivo,cuidado_infantil,Das Angebot ist gut.,Angebote
 Betreuung,die,cuidado,sustantivo,cuidado_infantil,Die Betreuung ist wichtig.,
 Das heißt... (d.h.),,eso significa...,expresion,cuidado_infantil,"Das heißt, wir kommen später.",
 die Nerven verlieren,,perder los nervios,expresion,cuidado_infantil,Ich verliere die Nerven.,
-ein Kind bekommen,,tener un bebé,expresion,cuidado_infantil,Sie bekommt ein Kind.,
-Erzieher,der,educador (cuidador infantil),sustantivo,cuidado_infantil,Der Erzieher ist geduldig.,Erzieher
-Erzieherin,die,educadora (cuidadora infantil),sustantivo,cuidado_infantil,Die Erzieherin ist nett.,Erzieherinnen
+ein Kind bekommen,,tener un bebe,expresion,cuidado_infantil,Sie bekommt ein Kind.,
+Erzieher,der,educador,sustantivo,cuidado_infantil,Der Erzieher ist geduldig.,Erzieher
+Erzieherin,die,educadora,sustantivo,cuidado_infantil,Die Erzieherin ist nett.,Erzieherinnen
 freiwillig,,voluntario,adjetivo,cuidado_infantil,Die Arbeit ist freiwillig.,
 Grundschule,die,escuela primaria,sustantivo,cuidado_infantil,Die Grundschule ist nah.,Grundschulen
 Gruppe,die,grupo,sustantivo,cuidado_infantil,Die Gruppe ist groß.,Gruppen
-Kindertagesstätte,die,guardería,sustantivo,cuidado_infantil,Die Kindertagesstätte ist neu.,Kindertagesstätten
-Kita,die,guardería (abreviatura),sustantivo,cuidado_infantil,Die Kita ist geöffnet.,Kitas
-mancher/manche/manches,,"algún, cierto",adjetivo,cuidado_infantil,Manche Kinder spielen draußen.,
+Kindertagesstätte,die,guarderia,sustantivo,cuidado_infantil,Die Kindertagesstätte ist neu.,Kindertagesstätten
+Kita,die,guarderia,sustantivo,cuidado_infantil,Die Kita ist geöffnet.,Kitas
+mancher/manche/manches,,"algun, cierto",adjetivo,cuidado_infantil,Manche Kinder spielen draußen.,
 schwanger,,embarazada,adjetivo,cuidado_infantil,Sie ist schwanger.,
-schwierig,,difícil,adjetivo,cuidado_infantil,Die Aufgabe ist schwierig.,
-Tagesmutter,die,cuidadora infantil (en casa),sustantivo,cuidado_infantil,Die Tagesmutter ist zuverlässig.,Tagesmütter
+schwierig,,dificil,adjetivo,cuidado_infantil,Die Aufgabe ist schwierig.,
+Tagesmutter,die,cuidadora infantil,sustantivo,cuidado_infantil,Die Tagesmutter ist zuverlässig.,Tagesmütter
 zusammen sein,,estar juntos,expresion,cuidado_infantil,Wir sind zusammen.,
+besonderer/besondere/besonderes,,especial,adjetivo,convivencia,Das ist ein besonderer Tag.,
+Bewohner,der,residente,sustantivo,convivencia,Der Bewohner ist freundlich.,Bewohner
+Bewohnerin,die,residente,sustantivo,convivencia,Die Bewohnerin ist neu.,Bewohnerinnen
+früher,,antes,adverbio,convivencia,Früher wohnte ich in Berlin.,
+öfter,,mas seguido,adverbio,convivencia,Wir sehen uns öfter.,
+Unterschied,der,diferencia,sustantivo,convivencia,Der Unterschied ist klar.,Unterschiede
+verwandt,,emparentado,adjetivo,convivencia,Wir sind verwandt.,
+Ausland,das,extranjero,sustantivo,viajes,Er lebt im Ausland.,
+Befragte,der,encuestado,sustantivo,viajes,Der Befragte antwortet ehrlich.,Befragten
+Befragte,die,encuestada,sustantivo,viajes,Die Befragte antwortet ehrlich.,Befragten
+Ergebnis,das,resultado,sustantivo,viajes,Das Ergebnis ist klar.,Ergebnisse
+Fernreise,die,viaje de larga distancia,sustantivo,viajes,Die Fernreise ist teuer.,Fernreisen
+Flug,der,vuelo,sustantivo,viajes,Der Flug ist pünktlich.,Flüge
+Geschäftsreise,die,viaje de negocios,sustantivo,viajes,Die Geschäftsreise ist kurz.,Geschäftsreisen
+Gruppenreise,die,viaje en grupo,sustantivo,viajes,Die Gruppenreise ist lustig.,Gruppenreisen
+Hinflug,der,vuelo de ida,sustantivo,viajes,Der Hinflug ist günstig.,Hinflüge
+Kultur,die,cultura,sustantivo,viajes,Die Kultur ist interessant.,Kulturen
+Ort,der,lugar,sustantivo,viajes,Der Ort ist schön.,Orte
+praktisch,,practico,adjetivo,viajes,Das ist sehr praktisch.,
+privat,,privado,adjetivo,viajes,Das ist privat.,
+Prozent,das,por ciento,sustantivo,viajes,Zehn Prozent sind viel.,Prozente
+Reisebüro,das,agencia de viajes,sustantivo,viajes,Das Reisebüro hilft gern.,Reisebüros
+Rückflug,der,vuelo de regreso,sustantivo,viajes,Der Rückflug ist morgen.,Rückflüge
+Rundreise,die,viaje circular,sustantivo,viajes,Die Rundreise dauert zwei Wochen.,Rundreisen
+Städteurlaub,der,vacaciones urbanas,sustantivo,viajes,Der Städteurlaub war schön.,Städteurlaube
+Strandurlaub,der,vacaciones de playa,sustantivo,viajes,Der Strandurlaub ist entspannend.,Strandurlaube
+unterwegs,,en camino,adverbio,viajes,Wir sind unterwegs.,
+angenehm,,agradable,adjetivo,hotel,Das Zimmer ist angenehm.,
+Aufenthalt,der,estadia,sustantivo,hotel,Der Aufenthalt war schön.,Aufenthalte
+Badewanne,die,bañera,sustantivo,hotel,Die Badewanne ist sauber.,Badewannen
+Cocktail,der,coctel,sustantivo,hotel,Der Cocktail ist lecker.,Cocktails
+Doppelzimmer,das,habitacion doble,sustantivo,hotel,Das Doppelzimmer ist frei.,Doppelzimmer
+Einzelzimmer,das,habitacion individual,sustantivo,hotel,Das Einzelzimmer ist klein.,Einzelzimmer
+erholsam,,relajante,adjetivo,hotel,Der Urlaub war erholsam.,
+Frühstücksbuffet,das,buffet de desayuno,sustantivo,hotel,Das Frühstücksbuffet ist reichhaltig.,Frühstücksbuffets
+Gang,der,pasillo,sustantivo,hotel,Der Gang ist lang.,Gänge
+gleich,,enseguida,adverbio,hotel,Ich komme gleich.,
+Haustier,das,mascota,sustantivo,hotel,Das Haustier ist süß.,Haustiere
+Hotelmanager,der,gerente de hotel,sustantivo,hotel,Der Hotelmanager ist freundlich.,Hotelmanager
+Hotelmanagerin,die,gerente de hotel,sustantivo,hotel,Die Hotelmanagerin ist kompetent.,Hotelmanagerinnen
+inbegriffen,,incluido,adjetivo,hotel,Das Frühstück ist inbegriffen.,
+Pension,die,pension,sustantivo,hotel,Die Pension ist günstig.,Pensionen
+Pass,der,pasaporte,sustantivo,viajes,Der Pass ist gültig.,Pässe
+Rezeption,die,recepcion,sustantivo,hotel,Die Rezeption ist rund um die Uhr geöffnet.,Rezeptionen
+Rezeptionist,der,recepcionista,sustantivo,hotel,Der Rezeptionist hilft gern.,Rezeptionisten
+Rezeptionistin,die,recepcionista,sustantivo,hotel,Die Rezeptionistin lächelt.,Rezeptionistinnen
+Roomboy,der,mozo de habitacion,sustantivo,hotel,Der Roomboy bringt das Gepäck.,Roomboys
+Sauna,die,sauna,sustantivo,hotel,Die Sauna ist heiß.,Saunen
+Schlafsaal,der,dormitorio compartido,sustantivo,hotel,Der Schlafsaal ist groß.,Schlafsäle
+stressig,,estresante,adjetivo,hotel,Die Reise war stressig.,
+Übernachtung,die,pernoctacion,sustantivo,hotel,Die Übernachtung kostet fünfzig Euro.,Übernachtungen
+Zimmermädchen,das,mucama,sustantivo,hotel,Das Zimmermädchen putzt das Zimmer.,Zimmermädchen
+Fahrschein,der,boleto,sustantivo,viajes,Der Fahrschein ist gültig.,Fahrscheine
+gegen,,alrededor de,preposicion,viajes,Wir kommen gegen acht Uhr an.,
+Gleis,das,anden,sustantivo,viajes,Der Zug fährt von Gleis drei ab.,Gleise
+Hauptbahnhof,der,estacion central,sustantivo,viajes,Der Hauptbahnhof ist groß.,Hauptbahnhöfe
+Hinfahrt,die,viaje de ida,sustantivo,viajes,Die Hinfahrt war lang.,Hinfahrten
+lustig,,divertido,adjetivo,viajes,Der Film ist lustig.,
+Reiseführer,der,guia de viaje,sustantivo,viajes,Der Reiseführer ist nützlich.,Reiseführer
+Rückfahrt,die,viaje de regreso,sustantivo,viajes,Die Rückfahrt war ruhig.,Rückfahrten
+Senior,der,persona mayor,sustantivo,viajes,Der Senior reist gern.,Senioren
+Seniorin,die,persona mayor,sustantivo,viajes,Die Seniorin reist gern.,Seniorinnen
+sich sicher sein,,estar seguro/a,expresion,viajes,Ich bin mir sicher.,
+Sonnencreme,die,protector solar,sustantivo,viajes,Die Sonnencreme ist wichtig.,Sonnencremes
+Stadtrundgang,der,recorrido turistico por la ciudad,sustantivo,viajes,Der Stadtrundgang beginnt um zehn.,Stadtrundgänge
+Verbindung,die,conexion,sustantivo,viajes,Die Verbindung ist schnell.,Verbindungen
+vielleicht,,quizas,adverbio,viajes,Vielleicht komme ich später.,
+wahrscheinlich,,probablemente,adverbio,viajes,Es regnet wahrscheinlich.,
+automatisch,,automaticamente,adverbio,viajes,Das Ticket wird automatisch entwertet.,
+Bahnsteig,der,anden,sustantivo,viajes,Der Bahnsteig ist voll.,Bahnsteige
+einfache Fahrt,,boleto sencillo,expresion,viajes,Ich möchte eine einfache Fahrt.,
+Einzelticket,das,boleto individual,sustantivo,viajes,Das Einzelticket ist günstig.,Einzeltickets
+Ermäßigung,die,descuento,sustantivo,viajes,Die Ermäßigung gilt für Studenten.,Ermäßigungen
+Erwachsene,der,adulto,sustantivo,viajes,Der Erwachsene kauft ein Ticket.,Erwachsenen
+Erwachsene,die,adulta,sustantivo,viajes,Die Erwachsene kauft ein Ticket.,Erwachsenen
+ICE,der,tren de alta velocidad,sustantivo,viajes,Der ICE ist schnell.,ICEs
+Kleingeld,das,cambio,sustantivo,viajes,Ich habe kein Kleingeld.,
+kostenlos,,gratis,adjetivo,viajes,Der Eintritt ist kostenlos.,
+niedrig,,bajo,adjetivo,viajes,Der Preis ist niedrig.,
+Regionalbahn,die,tren regional,sustantivo,viajes,Die Regionalbahn ist langsam.,Regionalbahnen
+S-Bahn,die,tren urbano,sustantivo,viajes,Die S-Bahn fährt alle zehn Minuten.,S-Bahnen
+Schalter,der,ventanilla,sustantivo,viajes,Der Schalter ist geöffnet.,Schalter
+so früh wie möglich,,lo antes posible,expresion,viajes,Komm so früh wie möglich.,
+Start,der,inicio,sustantivo,viajes,Der Start ist um acht Uhr.,Starts
+Strecke,die,trayecto,sustantivo,viajes,Die Strecke ist lang.,Strecken
+übrigens,,por cierto,adverbio,viajes,"Übrigens, ich komme später.",

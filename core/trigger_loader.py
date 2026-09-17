@@ -15,7 +15,7 @@ def cargar_disparadores(ruta_csv):
     if not os.path.exists(ruta_csv):
         raise FileNotFoundError(f"No se encontró el CSV de disparadores: {ruta_csv}")
 
-    with open(ruta_csv, encoding="utf-8") as f:
+    with open(ruta_csv, encoding="utf-8-sig") as f:
         lector = csv.DictReader(f)
         faltantes = [c for c in COLUMNAS_REQUERIDAS if c not in (lector.fieldnames or [])]
         if faltantes:
